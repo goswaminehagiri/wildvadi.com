@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Plan safe, action-packed school picnics, educational excursions, and college freshers or farewell fests at WildVadi Adventure Park, Gurugram." />
+  <title>School Picnics &amp; College Events | WildVadi Gurugram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Bricolage+Grotesque:wght@700;800&family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="school-college.css" />
+</head>
+<body class="home-page school-page">
+  <!-- ================= FLOATING HEADER ================= -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+        <span class="brand-wordmark" aria-hidden="true">WildVadi</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#campus-tracks">Age Tracks</a></li>
+        <li><a href="#day-schedule">Day Schedule</a></li>
+        <li><a href="#safety-teachers">Safety &amp; Staff</a></li>
+        <li><a href="#student-dining">Meals</a></li>
+        <li><a href="#excursion-planner">Book Trip</a></li>
+      </ul>
+
+      <a href="#excursion-planner" class="btn-book-nav">
+        <span>Plan Campus Trip</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= 1. SPLIT COLLAGE HERO ================= -->
+    <section class="sc-hero" aria-label="WildVadi School and College Events">
+      <div class="container sc-hero-grid">
+        <div>
+          <div class="sc-audience-pills">
+            <a href="#campus-tracks" class="sc-audience-pill" data-jump-track="junior">🎒 School Picnics (K–12)</a>
+            <a href="#campus-tracks" class="sc-audience-pill" data-jump-track="college">🎓 College Trips &amp; Fests</a>
+          </div>
+
+          <h1 class="sc-hero-title">
+            The Ultimate <span class="sc-highlight">Campus Field Trip</span> &amp; Adventure Fest
+          </h1>
+
+          <p class="sc-hero-sub">
+            From joyful Class 1–5 picnics to high-thrill college freshers &amp; farewell bashes — 15+ safe green acres in Gurugram with dedicated bus parking, certified instructors, and unlimited student-friendly meals.
+          </p>
+
+          <div class="sc-hero-actions">
+            <a href="#excursion-planner" class="btn-sc-primary">
+              <span>Calculate Group Passes</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#day-schedule" class="btn-sc-secondary">See 9 AM – 5 PM Schedule</a>
+          </div>
+
+          <div class="sc-hero-trust-row">
+            <div class="sc-trust-chip"><span>🚌</span> Free Coach &amp; Bus Parking</div>
+            <div class="sc-trust-chip"><span>🩺</span> On-Site Nurse &amp; First Aid</div>
+            <div class="sc-trust-chip"><span>👩‍🏫</span> 1 Free Staff Pass / 15 Students</div>
+          </div>
+        </div>
+
+        <div class="sc-collage" aria-label="Students enjoying WildVadi">
+          <div class="sc-sticker-badge">
+            <strong>25 to 600+</strong>
+            <span>Students per Batch</span>
+          </div>
+
+          <figure class="sc-polaroid sc-pol-1">
+            <img src="https://www.wildvadi.com/assets/images/school-outings.webp" alt="School students cheering together at WildVadi" />
+            <figcaption>School Picnic Squads</figcaption>
+          </figure>
+
+          <figure class="sc-polaroid sc-pol-2">
+            <img src="assets/hero-zipline.jpg" alt="Student soaring on the Flying Fox zipline" />
+            <figcaption>Sky-High Zipline Thrills</figcaption>
+          </figure>
+
+          <figure class="sc-polaroid sc-pol-3">
+            <img src="assets/kids-painted-hands.jpg" alt="Kids showing colorful painted hands at WildVadi" />
+            <figcaption>Creative Play &amp; Fun</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RUNNING CAMPUS TICKER ================= -->
+    <div class="sc-ticker-band" aria-hidden="true">
+      <div class="sc-ticker-track">
+        <div class="sc-ticker-group">
+          <span>Safe Enclosed 15+ Acre Campus</span><span class="sc-ticker-dot">★</span>
+          <span>Dedicated Teachers Lounge</span><span class="sc-ticker-dot">★</span>
+          <span>50+ Age-Calibrated Activities</span><span class="sc-ticker-dot">★</span>
+          <span>Unlimited Pure-Veg &amp; Kid-Friendly Meals</span><span class="sc-ticker-dot">★</span>
+          <span>Rain Dance &amp; College DJ Floor</span><span class="sc-ticker-dot">★</span>
+        </div>
+        <div class="sc-ticker-group">
+          <span>Safe Enclosed 15+ Acre Campus</span><span class="sc-ticker-dot">★</span>
+          <span>Dedicated Teachers Lounge</span><span class="sc-ticker-dot">★</span>
+          <span>50+ Age-Calibrated Activities</span><span class="sc-ticker-dot">★</span>
+          <span>Unlimited Pure-Veg &amp; Kid-Friendly Meals</span><span class="sc-ticker-dot">★</span>
+          <span>Rain Dance &amp; College DJ Floor</span><span class="sc-ticker-dot">★</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= 2. AGE & CAMPUS TRACK SELECTOR ================= -->
+    <section class="sc-tracks-section" id="campus-tracks">
+      <div class="container">
+        <div class="sc-sec-head">
+          <span class="sc-kicker">TAILORED BY AGE &amp; GRADE</span>
+          <h2>Pick Your <em>Campus Track</em></h2>
+          <p>Every age group gets its own safety gear, activity mix, and supervision ratio so teachers can relax while students have the time of their lives.</p>
+        </div>
+
+        <div class="sc-track-tabs" role="tablist" aria-label="Select school or college track">
+          <button type="button" class="sc-track-tab is-active" role="tab" aria-selected="true" data-track="junior">
+            <span>🧸</span>
+            <div>
+              Junior Explorers
+              <small>Classes 1 to 5 (Ages 6–10)</small>
+            </div>
+          </button>
+          <button type="button" class="sc-track-tab" role="tab" aria-selected="false" data-track="highschool">
+            <span>🧗</span>
+            <div>
+              High School Adventurers
+              <small>Classes 6 to 12 (Ages 11–17)</small>
+            </div>
+          </button>
+          <button type="button" class="sc-track-tab" role="tab" aria-selected="false" data-track="college">
+            <span>🎧</span>
+            <div>
+              College &amp; University
+              <small>Freshers, Trips &amp; Farewell</small>
+            </div>
+          </button>
+        </div>
+
+        <!-- Track 1: Junior -->
+        <article class="sc-track-panel is-active" data-track-panel="junior">
+          <div class="sc-track-media">
+            <img src="assets/kids-painted-hands.jpg" alt="Junior school kids enjoying creative outdoor games" loading="lazy" />
+            <span class="sc-track-badge">Soft-Play &amp; Guided Zones</span>
+          </div>
+          <div class="sc-track-body">
+            <span class="sc-kicker is-coral">CLASSES 1–5</span>
+            <h3>Gentle Thrills, Magic &amp; Meadow Play</h3>
+            <p>Designed around curious young learners with cushioned play zones, animal/nature spotting, and cheerful park marshals guiding every group.</p>
+            <ul class="sc-track-checklist">
+              <li>✓ Mini Jungle Safari Ride</li>
+              <li>✓ Kids Trampoline &amp; Inflatable</li>
+              <li>✓ Tug-of-War &amp; Sack Races</li>
+              <li>✓ Puppet / Magic Show Corner</li>
+              <li>✓ Low-Height Rope Trail</li>
+              <li>✓ Splash Pool &amp; Rain Mist</li>
+            </ul>
+            <div class="sc-track-meta-row">
+              <span class="sc-ratio-pill">🛡️ 1 Park Marshal per 12 Kids</span>
+              <a href="#excursion-planner" class="btn-sc-primary">Book Junior Picnic</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Track 2: High School -->
+        <article class="sc-track-panel" data-track-panel="highschool">
+          <div class="sc-track-media">
+            <img src="https://www.wildvadi.com/assets/images/opt/Ziplining.webp" alt="High school students on zipline and ropes course" loading="lazy" />
+            <span class="sc-track-badge">Confidence &amp; Outdoor Grit</span>
+          </div>
+          <div class="sc-track-body">
+            <span class="sc-kicker is-coral">CLASSES 6–12</span>
+            <h3>High Ropes, Zipline &amp; House Challenges</h3>
+            <p>Channel teen energy into confidence-building aerial obstacles, inter-house archery &amp; cricket, and a high-energy rain dance finale.</p>
+            <ul class="sc-track-checklist">
+              <li>✓ Flying Fox Zipline</li>
+              <li>✓ Multi-Level Rope Course</li>
+              <li>✓ Archery &amp; Rifle Shooting</li>
+              <li>✓ Commando Net &amp; Wall Climb</li>
+              <li>✓ Rain Dance &amp; DJ Beats</li>
+              <li>✓ Inter-Section Turf Games</li>
+            </ul>
+            <div class="sc-track-meta-row">
+              <span class="sc-ratio-pill">🛡️ Certified Harness &amp; Helmet Crew</span>
+              <a href="#excursion-planner" class="btn-sc-primary">Book High School Trip</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Track 3: College -->
+        <article class="sc-track-panel" data-track-panel="college">
+          <div class="sc-track-media">
+            <img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp" alt="College students playing paintball tournament" loading="lazy" />
+            <span class="sc-track-badge">Fests, Freshers &amp; Farewell</span>
+          </div>
+          <div class="sc-track-body">
+            <span class="sc-kicker is-coral">UG / PG / CLUBS</span>
+            <h3>Paintball Battles, ATV Laps &amp; DJ Bash</h3>
+            <p>Skip the cramped banquet hall. Host your society trip, freshers welcome, or farewell day out with dirt-track ATVs, paintball, and an open-air DJ floor.</p>
+            <ul class="sc-track-checklist">
+              <li>✓ Paintball Squad Arenas</li>
+              <li>✓ Off-Road ATV Dirt Track</li>
+              <li>✓ Sky Roller &amp; Giant Swing</li>
+              <li>✓ Live DJ &amp; Rain Dance Arena</li>
+              <li>✓ Stage &amp; Mic for Fest Awards</li>
+              <li>✓ Sunset Bonfire Add-On</li>
+            </ul>
+            <div class="sc-track-meta-row">
+              <span class="sc-ratio-pill">🎵 Custom Playlist &amp; Emcee Support</span>
+              <a href="#excursion-planner" class="btn-sc-primary">Book College Event</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 3. FULL-DAY EXCURSION TIMELINE ================= -->
+    <section class="sc-timeline-section" id="day-schedule">
+      <div class="container">
+        <div class="sc-sec-head">
+          <span class="sc-kicker">ZERO-HASSLE LOGISTICS</span>
+          <h2>A Typical Day: <em>9 AM to 5 PM</em></h2>
+          <p>We run like clockwork so buses arrive smoothly, students stay hydrated, and nobody misses a single ride or meal.</p>
+        </div>
+
+        <div class="sc-timeline-grid">
+          <div class="sc-time-card">
+            <span class="sc-time-chip">09:00 AM</span>
+            <span class="sc-time-icon" aria-hidden="true">🚌</span>
+            <h3>Bus Gate &amp; Wristbands</h3>
+            <p>Dedicated coach parking, colour-coded student bands by class/house, and welcome briefing.</p>
+          </div>
+
+          <div class="sc-time-card">
+            <span class="sc-time-chip">09:30 AM</span>
+            <span class="sc-time-icon" aria-hidden="true">🥐</span>
+            <h3>Morning Fuel</h3>
+            <p>Hot breakfast buffet &amp; fresh juice/milk before heading out to the morning zones.</p>
+          </div>
+
+          <div class="sc-time-card">
+            <span class="sc-time-chip">10:30 AM</span>
+            <span class="sc-time-icon" aria-hidden="true">🧗</span>
+            <h3>Adventure Rotations</h3>
+            <p>Guided group rotations across Zipline, Ropes, Archery, Jungle Safari &amp; Lawn Games.</p>
+          </div>
+
+          <div class="sc-time-card">
+            <span class="sc-time-chip">01:30 PM</span>
+            <span class="sc-time-icon" aria-hidden="true">🍛</span>
+            <h3>Grand Lunch Buffet</h3>
+            <p>Shaded dining pavilion with unlimited kid-loved North Indian &amp; Continental dishes.</p>
+          </div>
+
+          <div class="sc-time-card">
+            <span class="sc-time-chip">03:00 PM</span>
+            <span class="sc-time-icon" aria-hidden="true">💃</span>
+            <h3>Rain Dance &amp; Chaat</h3>
+            <p>DJ rain dance party, evening golgappa/jalebi counter, and 05:00 PM headcount boarding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. SAFETY & TEACHER PERKS ================= -->
+    <section class="sc-safety-section" id="safety-teachers">
+      <div class="container sc-safety-grid">
+        <div class="sc-safety-copy">
+          <span class="sc-kicker">SAFETY-FIRST CAMPUS</span>
+          <h2>Built for <em>Principal &amp; Parent</em> Peace of Mind</h2>
+          <p>Every boundary, harness, and water station at WildVadi is checked daily before school buses roll in.</p>
+
+          <div class="sc-safety-list">
+            <div class="sc-safety-item">
+              <strong>Perimeter-Gated Grounds</strong>
+              <span>100% enclosed 15+ acre park with trained security marshals at every gate.</span>
+            </div>
+            <div class="sc-safety-item">
+              <strong>Certified Adventure Gear</strong>
+              <span>EN-certified harnesses, helmets, and double-lock carabiners inspected every morning.</span>
+            </div>
+            <div class="sc-safety-item">
+              <strong>Medical &amp; Hydration</strong>
+              <span>On-site nurse, first-aid room, RO chilled water points, and tie-up with nearby hospital.</span>
+            </div>
+            <div class="sc-safety-item">
+              <strong>Separate Changing Rooms</strong>
+              <span>Clean, staffed changing &amp; locker rooms for boys, girls, and faculty after Rain Dance.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="sc-teacher-card" aria-label="Perks for teachers and faculty">
+          <span class="sc-teacher-tag">FACULTY &amp; COORDINATOR PERKS</span>
+          <h3>Teachers &amp; Escorts Deserve a Break Too</h3>
+          <ul>
+            <li><span>✦</span><span><strong>1 Complimentary Staff Pass</strong> for every 15 paying students.</span></li>
+            <li><span>✦</span><span><strong>Shaded Teachers' Lounge</strong> with unlimited artisanal tea, coffee &amp; snacks.</span></li>
+            <li><span>✦</span><span><strong>Dedicated Park Coordinator</strong> assigned to your school/college from arrival to departure.</span></li>
+            <li><span>✦</span><span><strong>Pre-Visit Recce Welcome:</strong> Principals &amp; faculty reps can inspect the park before booking.</span></li>
+          </ul>
+          <a href="#excursion-planner" class="btn-sc-primary">Schedule a Recce / Quote</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= 5. STUDENT-FRIENDLY MEAL TIERS ================= -->
+    <section class="sc-food-section" id="student-dining">
+      <div class="container">
+        <div class="sc-sec-head">
+          <span class="sc-kicker">UNLIMITED ALL-DAY DINING</span>
+          <h2>Student-Approved <em>3-Meal Feast</em></h2>
+          <p>Hygienic, freshly cooked, and mild-spice friendly — with zero extra charges for second helpings.</p>
+        </div>
+
+        <div class="sc-meal-grid">
+          <article class="sc-meal-card">
+            <div class="sc-meal-img">
+              <img src="assets/food-chole.jpg" alt="Hot breakfast chole bhature and snacks" loading="lazy" />
+              <span class="sc-meal-time">09:30 AM – 11:00 AM</span>
+            </div>
+            <div class="sc-meal-body">
+              <h3>Morning Energy Breakfast</h3>
+              <p>Poha, stuffed parathas, sandwiches, hot chole bhature, flavoured milk/juice &amp; tea/coffee for faculty.</p>
+            </div>
+          </article>
+
+          <article class="sc-meal-card">
+            <div class="sc-meal-img">
+              <img src="assets/food-paneer.jpg" alt="Unlimited buffet lunch with paneer" loading="lazy" />
+              <span class="sc-meal-time">01:00 PM – 02:45 PM</span>
+            </div>
+            <div class="sc-meal-body">
+              <h3>Grand Campus Lunch</h3>
+              <p>Paneer butter masala, dal makhani, jeera rice, hakka noodles, assorted breads, fresh salad &amp; gulab jamun.</p>
+            </div>
+          </article>
+
+          <article class="sc-meal-card">
+            <div class="sc-meal-img">
+              <img src="assets/food-golgappa.jpg" alt="Evening golgappa and jalebi counter" loading="lazy" />
+              <span class="sc-meal-time">04:00 PM – 05:00 PM</span>
+            </div>
+            <div class="sc-meal-body">
+              <h3>Evening Tuck &amp; Chaat</h3>
+              <p>Crispy golgappa, aloo tikki, hot jalebi, French fries &amp; refreshing lemon shikanji before boarding buses.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="sc-diet-note">
+          🥗 100% Pure-Veg Kitchen Available &bull; Jain / No-Onion-Garlic &amp; Allergy-Safe Trays Prepared on Prior Request
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. MEMORIES STRIP + FAQ ACCORDION ================= -->
+    <section class="sc-memories-faq">
+      <div class="container">
+        <div class="sc-strip-grid">
+          <div class="sc-strip-card" style="--rot: -2.5deg">
+            <img src="assets/adv-action-play.jpg" alt="Students playing outdoor obstacle games" loading="lazy" />
+            <span>Obstacle Relays</span>
+          </div>
+          <div class="sc-strip-card" style="--rot: 2deg">
+            <img src="assets/family-meadow.jpg" alt="Green lawn picnic gathering" loading="lazy" />
+            <span>Lush Green Lawns</span>
+          </div>
+          <div class="sc-strip-card" style="--rot: -1.5deg">
+            <img src="https://www.wildvadi.com/assets/images/gallery/6.jpeg" alt="Students dancing in rain dance zone" loading="lazy" />
+            <span>Rain Dance Bash</span>
+          </div>
+          <div class="sc-strip-card" style="--rot: 2.5deg">
+            <img src="assets/food-jalebi.jpg" alt="Fresh hot jalebi served at WildVadi" loading="lazy" />
+            <span>Hot Jalebi Treats</span>
+          </div>
+        </div>
+
+        <div class="sc-faq-wrap">
+          <div class="sc-sec-head">
+            <span class="sc-kicker">COORDINATOR FAQ</span>
+            <h2>Quick Answers for <em>Trip Organizers</em></h2>
+          </div>
+
+          <div class="sc-faq-list" id="scFaqList">
+            <div class="sc-faq-item is-open">
+              <button type="button" class="sc-faq-btn" aria-expanded="true">
+                <span>What is the minimum group size for school or college packages?</span>
+                <span class="sc-faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="sc-faq-ans">
+                School and college group tariffs start from 25 students and scale seamlessly up to 600+ students in a single day, with custom batching across zones.
+              </div>
+            </div>
+
+            <div class="sc-faq-item">
+              <button type="button" class="sc-faq-btn" aria-expanded="false">
+                <span>Is bus parking available inside the campus?</span>
+                <span class="sc-faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="sc-faq-ans">
+                Yes! We have free, gated parking for 15+ school buses and deluxe coaches right near the welcome gate, plus rest space for drivers.
+              </div>
+            </div>
+
+            <div class="sc-faq-item">
+              <button type="button" class="sc-faq-btn" aria-expanded="false">
+                <span>How many teachers or faculty members get complimentary entry?</span>
+                <span class="sc-faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="sc-faq-ans">
+                We provide 1 complimentary faculty/teacher pass for every 15 paying students, including full access to meals and the shaded Teachers' Lounge.
+              </div>
+            </div>
+
+            <div class="sc-faq-item">
+              <button type="button" class="sc-faq-btn" aria-expanded="false">
+                <span>Can colleges book DJ, stage, and mic for freshers or farewells?</span>
+                <span class="sc-faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="sc-faq-ans">
+                Absolutely. College groups can reserve our open-air DJ arena, stage, cordless mics, and custom award/title ceremony slots with advance notice.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. EXCURSION PLANNER & ENQUIRY ================= -->
+    <section class="sc-enquiry-section" id="excursion-planner">
+      <div class="container">
+        <div class="sc-planner-shell">
+          <div class="sc-calc-box">
+            <div>
+              <span class="sc-kicker is-coral">INSTANT PASS ESTIMATOR</span>
+              <h3>Plan Your School or College Batch</h3>
+              <p>Slide to estimate complimentary teacher passes and bus parking slots for your group.</p>
+            </div>
+
+            <div class="sc-slider-wrap">
+              <div class="sc-slider-head">
+                <label for="scStudentRange">Estimated Students</label>
+                <output id="scStudentOut" for="scStudentRange">120 Students</output>
+              </div>
+              <input type="range" id="scStudentRange" min="25" max="600" step="5" value="120" />
+
+              <div class="sc-calc-results">
+                <div class="sc-calc-stat">
+                  <strong id="scFreeStaffOut">8</strong>
+                  <span>Free Teacher / Faculty Passes</span>
+                </div>
+                <div class="sc-calc-stat">
+                  <strong id="scBusEstOut">3</strong>
+                  <span>Suggested Bus Slots</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sc-direct-contact">
+              <a href="tel:+919599595678">📞 Campus Desk: +91 959 959 5678</a>
+              <a href="mailto:info@wildvadi.com">✉️ info@wildvadi.com</a>
+              <span>📍 Sector 59, Golf Course Ext. Road, Gurugram</span>
+            </div>
+          </div>
+
+          <form class="sc-form-grid" id="scEnquiryForm" novalidate>
+            <h3>Request School / College Tariff</h3>
+
+            <div class="sc-row-2">
+              <div class="sc-field">
+                <label for="scInstitution">School / College Name *</label>
+                <input type="text" id="scInstitution" name="institution" placeholder="e.g. DPS Gurugram / DU Society" required />
+              </div>
+              <div class="sc-field">
+                <label for="scCoordinator">Coordinator / Teacher Name *</label>
+                <input type="text" id="scCoordinator" name="coordinator" placeholder="Full name" required />
+              </div>
+            </div>
+
+            <div class="sc-row-2">
+              <div class="sc-field">
+                <label for="scPhone">Phone / WhatsApp Number *</label>
+                <input type="tel" id="scPhone" name="phone" placeholder="+91 98XXX XXXXX" required />
+              </div>
+              <div class="sc-field">
+                <label for="scEmail">Institution Email</label>
+                <input type="email" id="scEmail" name="email" placeholder="coordinator@school.edu" />
+              </div>
+            </div>
+
+            <div class="sc-row-2">
+              <div class="sc-field">
+                <label for="scTrackSelect">Group Category</label>
+                <select id="scTrackSelect" name="category">
+                  <option value="junior">School Picnic (Classes 1–5)</option>
+                  <option value="highschool">High School Excursion (Classes 6–12)</option>
+                  <option value="college">College Trip / Freshers / Farewell</option>
+                </select>
+              </div>
+              <div class="sc-field">
+                <label for="scStudentCountInput">Approx. Student Count</label>
+                <input type="number" id="scStudentCountInput" name="students" min="25" max="1000" value="120" />
+              </div>
+            </div>
+
+            <div class="sc-row-2">
+              <div class="sc-field">
+                <label for="scDate">Preferred Trip Date</label>
+                <input type="date" id="scDate" name="date" />
+              </div>
+              <div class="sc-field">
+                <label for="scFoodPref">Meal Preference</label>
+                <select id="scFoodPref" name="mealPref">
+                  <option value="pure-veg">100% Pure Veg Menu</option>
+                  <option value="jain">Pure Veg + Jain Counter</option>
+                  <option value="custom">Custom / College Fest Menu</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="sc-field">
+              <label for="scNotes">Special Requests (Buses, DJ, Recce Visit)</label>
+              <textarea id="scNotes" name="notes" rows="2" placeholder="Share number of buses, preferred activities, or if you'd like a recce visit..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-sc-primary">
+              <span>Get School / College Quote</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <div class="sc-form-status" id="scFormStatus" hidden role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FULL WILDVADI FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="zones.html">Zones</a></li>
+          <li><a href="wildvadi.html">Wildvadi</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="school-college-events.html">School &amp; College Events</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="family-events.html">Birthday Celebrations</a></li>
+          <li><a href="group-booking.html">Group Booking</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help Centre</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana - 122002.</p>
+    </div>
+  </footer>
+
+  <script src="school-college.js"></script>
+</body>
+</html>

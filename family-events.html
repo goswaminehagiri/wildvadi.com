@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Celebrate birthdays, family reunions, anniversaries, and pre-wedding brunches in open green lawns at WildVadi Adventure Park, Gurugram." />
+  <title>Family Events, Birthdays &amp; Reunions | WildVadi Gurugram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Bricolage+Grotesque:wght@700;800&family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Kaushan+Script&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="family-events.css" />
+</head>
+<body class="home-page family-page">
+  <!-- ================= FLOATING HEADER ================= -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+        <span class="brand-wordmark" aria-hidden="true">WildVadi</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#occasions">Occasions</a></li>
+        <li><a href="#every-generation">All Ages</a></li>
+        <li><a href="#family-slider">Photos</a></li>
+        <li><a href="#party-builder">Party Builder</a></li>
+        <li><a href="#celebration-dining">Dining</a></li>
+        <li><a href="#family-enquiry">Book Party</a></li>
+      </ul>
+
+      <a href="#family-enquiry" class="btn-book-nav">
+        <span>Plan Celebration</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= 1. FESTIVE ARCH HERO ================= -->
+    <section class="fam-hero" aria-label="WildVadi Family Celebrations">
+      <div class="fam-confetti" id="famConfetti" aria-hidden="true"></div>
+
+      <div class="container fam-hero-grid">
+        <div>
+          <div class="fam-occasion-chips">
+            <span>🎂 Kids Birthdays</span>
+            <span>🏡 Family Reunions</span>
+            <span>🥂 Anniversaries</span>
+            <span>🌼 Haldi &amp; Mehndi</span>
+          </div>
+
+          <h1 class="fam-hero-title">
+            Make Family Memories <em>Under Open Skies</em>
+          </h1>
+
+          <p class="fam-hero-sub">
+            Trade indoor banquet halls for 15+ sunlit green acres. Private shaded cabanas, 50+ activities for toddlers to grandparents, and live festive chaat counters in Gurugram.
+          </p>
+
+          <div class="fam-hero-actions">
+            <a href="#party-builder" class="btn-fam-primary">
+              <span>Customize Your Party</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#every-generation" class="btn-fam-outline">See Activities for All Ages</a>
+          </div>
+        </div>
+
+        <div class="fam-arches" aria-label="Family celebration moments at WildVadi">
+          <div class="fam-cabana-pill">
+            <strong>Private Cabanas</strong>
+            <span>For 15 to 200+ Guests</span>
+          </div>
+
+          <figure class="fam-arch-card is-main">
+            <img src="assets/family-meadow.jpg" alt="Parents and child sharing a family picnic in a sunny meadow" />
+            <figcaption class="fam-arch-ribbon">Family Time Outdoors</figcaption>
+          </figure>
+
+          <figure class="fam-arch-card is-side">
+            <img src="assets/kids-painted-hands.jpg" alt="Children enjoying colorful outdoor activities together" />
+            <figcaption class="fam-arch-ribbon">Fun for Every Generation</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. OCCASION SHOWCASE ================= -->
+    <section class="fam-occasions-sec" id="occasions">
+      <div class="container">
+        <div class="fam-sec-head">
+          <span class="fam-kicker">PICK YOUR CELEBRATION</span>
+          <h2>What Are We <em>Celebrating</em> Today?</h2>
+          <p>Tap an occasion to pre-load your party blueprint below — whether it’s an intimate 20-guest birthday or a 200-guest family mela.</p>
+        </div>
+
+        <div class="fam-occ-grid">
+          <button type="button" class="fam-occ-card is-selected" data-occ="birthday">
+            <span class="fam-occ-emoji">🎂</span>
+            <h3>Kids &amp; Milestone Birthdays</h3>
+            <p>Balloon arches, cake-cutting cabana, magic show, tattoo artist, and non-stop kids zone fun.</p>
+            <span class="fam-occ-action">Select Birthday Vibe →</span>
+          </button>
+
+          <button type="button" class="fam-occ-card" data-occ="reunion">
+            <span class="fam-occ-emoji">🏡</span>
+            <h3>Grand Family Reunions</h3>
+            <p>Multi-generation lawn games, tug-of-war, comfortable shaded seating for elders, and buffet feasts.</p>
+            <span class="fam-occ-action">Select Reunion Vibe →</span>
+          </button>
+
+          <button type="button" class="fam-occ-card" data-occ="anniversary">
+            <span class="fam-occ-emoji">🥂</span>
+            <h3>Anniversaries &amp; Brunches</h3>
+            <p>Golden-hour fairy lights, acoustic or DJ music, mocktail bar, and serene sunset views.</p>
+            <span class="fam-occ-action">Select Anniversary Vibe →</span>
+          </button>
+
+          <button type="button" class="fam-occ-card" data-occ="prewedding">
+            <span class="fam-occ-emoji">🌼</span>
+            <h3>Haldi, Mehndi &amp; Baby Showers</h3>
+            <p>Vibrant marigold decor lawns, dhol/DJ beats, rain dance splash, and live street chaat.</p>
+            <span class="fam-occ-action">Select Festive Vibe →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. 3-GENERATION FUN MATRIX ================= -->
+    <section class="fam-gen-sec" id="every-generation">
+      <div class="container">
+        <div class="fam-sec-head">
+          <span class="fam-kicker is-sage">ZERO BOREDOM FOR ANYONE</span>
+          <h2>Joy for <em>Every Generation</em></h2>
+          <p>The hardest part of family events is keeping toddlers, teens, and grandparents equally happy. Here, everyone gets their own favourite corner.</p>
+        </div>
+
+        <div class="fam-gen-grid">
+          <article class="fam-gen-card">
+            <div class="fam-gen-img">
+              <img src="assets/kids-painted-hands.jpg" alt="Little kids enjoying creative play" loading="lazy" />
+              <span class="fam-gen-age">Ages 3 – 10</span>
+            </div>
+            <div class="fam-gen-body">
+              <h3>Little Explorers</h3>
+              <ul>
+                <li>🎨 Face Painting &amp; Tattoo Corner</li>
+                <li>🎪 Trampoline, Inflatables &amp; Magic Show</li>
+                <li>🦁 Mini Jungle Safari Ride</li>
+                <li>💦 Gentle Splash &amp; Mist Zone</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="fam-gen-card">
+            <div class="fam-gen-img">
+              <img src="assets/hero-zipline.jpg" alt="Teens and parents on zipline adventure" loading="lazy" />
+              <span class="fam-gen-age">Teens &amp; Parents</span>
+            </div>
+            <div class="fam-gen-body">
+              <h3>Thrill Seekers &amp; Cousins</h3>
+              <ul>
+                <li>🦅 Flying Fox Zipline &amp; Sky Roller</li>
+                <li>🎯 Paintball &amp; Archery Showdowns</li>
+                <li>🏎️ Off-Road ATV Dirt Trails</li>
+                <li>🎶 Rain Dance &amp; DJ Floor</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="fam-gen-card">
+            <div class="fam-gen-img">
+              <img src="assets/family-meadow.jpg" alt="Grandparents and family relaxing in green meadow" loading="lazy" />
+              <span class="fam-gen-age">Elders &amp; Grandparents</span>
+            </div>
+            <div class="fam-gen-body">
+              <h3>Relaxed Garden Lounging</h3>
+              <ul>
+                <li>⛱️ Shaded Cabanas &amp; Cushioned Seating</li>
+                <li>☕ Unlimited Kulhad Chai &amp; Fresh Snacks</li>
+                <li>🌿 Peaceful Nature Walk &amp; Lawn Views</li>
+                <li>📸 Dedicated Family Portrait Spots</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BIG FAMILY PHOTOS SLIDER ================= -->
+    <section class="fam-slider-sec" id="family-slider" aria-label="Family celebration photo slider">
+      <div class="container">
+        <div class="fam-sec-head">
+          <span class="fam-kicker">BIG MOMENTS IN FRAMES</span>
+          <h2>Family Smiles <em>Up Close</em></h2>
+          <p>Swipe or click through real celebration moments across our green lawns, adventure trails, and golden-hour cabanas.</p>
+        </div>
+
+        <div class="fam-slider-shell" id="famPhotoSlider">
+          <div class="fam-slider-viewport">
+            <div class="fam-slider-track" id="famSliderTrack">
+              <figure class="fam-slide">
+                <img src="https://www.wildvadi.com/assets/images/family-function.webp" alt="Family celebrating together on green lawns at WildVadi" />
+                <figcaption>
+                  <span class="fam-slide-tag">Garden Celebrations</span>
+                  <strong>Open-Sky Birthdays &amp; Family Get-Togethers</strong>
+                </figcaption>
+              </figure>
+
+              <figure class="fam-slide">
+                <img src="assets/family-meadow.jpg" alt="Families relaxing together in the sunlit meadow" loading="lazy" />
+                <figcaption>
+                  <span class="fam-slide-tag">All Generations</span>
+                  <strong>Shaded Cabanas &amp; Lush Meadow Lawns</strong>
+                </figcaption>
+              </figure>
+
+              <figure class="fam-slide">
+                <img src="assets/kids-painted-hands.jpg" alt="Children enjoying colorful hand-painting activities" loading="lazy" />
+                <figcaption>
+                  <span class="fam-slide-tag">Kids Corner</span>
+                  <strong>Creative Play, Magic Shows &amp; Joyful Memories</strong>
+                </figcaption>
+              </figure>
+
+              <figure class="fam-slide">
+                <img src="assets/adv-action-play.jpg" alt="Family and cousins enjoying outdoor adventure play" loading="lazy" />
+                <figcaption>
+                  <span class="fam-slide-tag">Cousins Squad</span>
+                  <strong>50+ Outdoor Challenges for Teens &amp; Parents</strong>
+                </figcaption>
+              </figure>
+
+              <figure class="fam-slide">
+                <img src="https://www.wildvadi.com/assets/images/gallery/6.jpeg" alt="Family dancing in the rain dance zone" loading="lazy" />
+                <figcaption>
+                  <span class="fam-slide-tag">Rain Dance &amp; DJ</span>
+                  <strong>Celebrate Together on the Splash &amp; Music Floor</strong>
+                </figcaption>
+              </figure>
+
+              <figure class="fam-slide">
+                <img src="assets/cta-sunset-forest.jpg" alt="Golden hour sunset over WildVadi adventure lawns" loading="lazy" />
+                <figcaption>
+                  <span class="fam-slide-tag">Golden Hour</span>
+                  <strong>Magical Sunset Evenings &amp; Bonfire Gatherings</strong>
+                </figcaption>
+              </figure>
+            </div>
+
+            <button type="button" class="fam-slide-nav prev" id="famSlidePrev" aria-label="Previous family photo">&#10094;</button>
+            <button type="button" class="fam-slide-nav next" id="famSlideNext" aria-label="Next family photo">&#10095;</button>
+            <div class="fam-slide-counter" id="famSlideCounter" aria-live="polite">1 / 6</div>
+          </div>
+
+          <div class="fam-slider-thumbs" id="famSliderThumbs" aria-label="Choose a photo slide">
+            <button type="button" class="fam-thumb is-active" data-slide-idx="0" aria-label="Slide 1">
+              <img src="https://www.wildvadi.com/assets/images/family-function.webp" alt="" />
+            </button>
+            <button type="button" class="fam-thumb" data-slide-idx="1" aria-label="Slide 2">
+              <img src="assets/family-meadow.jpg" alt="" />
+            </button>
+            <button type="button" class="fam-thumb" data-slide-idx="2" aria-label="Slide 3">
+              <img src="assets/kids-painted-hands.jpg" alt="" />
+            </button>
+            <button type="button" class="fam-thumb" data-slide-idx="3" aria-label="Slide 4">
+              <img src="assets/adv-action-play.jpg" alt="" />
+            </button>
+            <button type="button" class="fam-thumb" data-slide-idx="4" aria-label="Slide 5">
+              <img src="https://www.wildvadi.com/assets/images/gallery/6.jpeg" alt="" />
+            </button>
+            <button type="button" class="fam-thumb" data-slide-idx="5" aria-label="Slide 6">
+              <img src="assets/cta-sunset-forest.jpg" alt="" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. INTERACTIVE PARTY VIBE BUILDER ================= -->
+    <section class="fam-builder-sec" id="party-builder">
+      <div class="container fam-builder-grid">
+        <div class="fam-builder-copy">
+          <span class="fam-kicker">INTERACTIVE PARTY BUILDER</span>
+          <h2>Craft Your <em>Custom Vibe</em></h2>
+          <p>Tap the celebration add-ons you’d love to include. We’ll attach your selections directly to your enquiry so our host prepares a tailored quote.</p>
+
+          <div class="fam-addon-pills" role="group" aria-label="Select party add-ons">
+            <button type="button" class="fam-addon-btn is-active" data-addon="Balloon &amp; Floral Arch Decor">🎈 Balloon &amp; Floral Arch</button>
+            <button type="button" class="fam-addon-btn is-active" data-addon="Cake Table &amp; Cabana Setup">🎂 Cake Table &amp; Cabana</button>
+            <button type="button" class="fam-addon-btn" data-addon="Magic Show &amp; Tattoo Artist">🪄 Magic Show &amp; Tattoo</button>
+            <button type="button" class="fam-addon-btn" data-addon="Private DJ &amp; Sunset Bonfire">🎧 Sunset DJ &amp; Bonfire</button>
+            <button type="button" class="fam-addon-btn" data-addon="Candid Family Photographer">📸 Candid Photographer</button>
+            <button type="button" class="fam-addon-btn" data-addon="Custom Welcome Signboard">🪧 Welcome Signboard</button>
+          </div>
+        </div>
+
+        <aside class="fam-blueprint-card" aria-label="Your party blueprint">
+          <span class="fam-kicker is-sage">YOUR PARTY BLUEPRINT</span>
+          <h3 id="famBlueprintTitle">Kids &amp; Milestone Birthdays</h3>
+          <ul class="fam-blueprint-list" id="famBlueprintList"></ul>
+          <a href="#family-enquiry" class="btn-fam-primary" style="width: 100%; justify-content: center;">Lock This Vibe &amp; Get Quote</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= 5. CELEBRATION DINING MOSAIC ================= -->
+    <section class="fam-dining-sec" id="celebration-dining">
+      <div class="container fam-dining-grid">
+        <div class="fam-dining-copy">
+          <span class="fam-kicker">FESTIVE CULINARY SAFARI</span>
+          <h2>A Feast That Feels Like a <em>Family Wedding</em></h2>
+          <p>From crisp live golgappas to rich North Indian mains and hot jalebis, every guest eats fresh, unlimited, and at their own pace.</p>
+
+          <ul class="fam-dining-perks">
+            <li><span>🌶️</span><span>Live Street Chaat Counter (Golgappa, Tikki, Papdi)</span></li>
+            <li><span>🍹</span><span>Fresh Mocktail &amp; Kulhad Masala Chai Station</span></li>
+            <li><span>🍟</span><span>Kid-Favourite Corner (Fries, Noodles, Pastries)</span></li>
+            <li><span>🥗</span><span>100% Pure-Veg &amp; Jain Options Available</span></li>
+          </ul>
+        </div>
+
+        <div class="fam-food-mosaic" aria-label="Festive food served at WildVadi">
+          <div class="fam-food-tile"><img src="assets/food-paneer.jpg" alt="Paneer Butter Masala buffet" loading="lazy" /></div>
+          <div class="fam-food-tile"><img src="assets/food-golgappa.jpg" alt="Live Golgappa Chaat" loading="lazy" /></div>
+          <div class="fam-food-tile"><img src="assets/food-chole.jpg" alt="Hot Chole Bhature" loading="lazy" /></div>
+          <div class="fam-food-tile"><img src="assets/food-jalebi.jpg" alt="Crispy Hot Jalebi" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. FAMILY VOICES ================= -->
+    <section class="fam-voices-sec" aria-label="Stories from families">
+      <div class="container">
+        <div class="fam-sec-head">
+          <span class="fam-kicker">HAPPY FAMILIES</span>
+          <h2>Memories Made at <em>WildVadi</em></h2>
+        </div>
+
+        <div class="fam-voices-grid">
+          <article class="fam-voice-card">
+            <div class="fam-voice-stars">★★★★★</div>
+            <p>“Hosted my son’s 8th birthday for 45 guests. The kids never left the trampoline and safari, and grandparents loved the shaded cabana &amp; hot jalebis!”</p>
+            <strong>— Ritu &amp; Ankit Malhotra, Gurugram</strong>
+          </article>
+
+          <article class="fam-voice-card">
+            <div class="fam-voice-stars">★★★★★</div>
+            <p>“Our 3-generation family reunion had 80 people from age 4 to 74. Everyone found something fun — zipline for cousins, chaat and music for elders.”</p>
+            <strong>— The Kapoor Family, South Delhi</strong>
+          </article>
+
+          <article class="fam-voice-card">
+            <div class="fam-voice-stars">★★★★★</div>
+            <p>“We did a daytime Haldi &amp; rain-dance brunch here. The marigold lawn setup and unlimited street food made it unforgettable without hotel stiffness.”</p>
+            <strong>— Meera &amp; Siddharth, DLF Phase 4</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. FAMILY CELEBRATION ENQUIRY ================= -->
+    <section class="fam-enquiry-sec" id="family-enquiry">
+      <div class="container">
+        <div class="fam-enquiry-box">
+          <div class="fam-enquiry-visual">
+            <img src="assets/cta-sunset-forest.jpg" alt="Golden hour sunset over WildVadi adventure lawns" loading="lazy" />
+            <div class="fam-enquiry-overlay">
+              <span class="fam-kicker">PRIVATE HOST DESK</span>
+              <h3>Let’s Plan Your Celebration</h3>
+              <p>Tell us your occasion and guest count — we’ll share cabana layouts, decor options &amp; per-person packages within 2 hours.</p>
+              <a href="tel:+919599595678">📞 +91 959 959 5678</a>
+              <span>📍 Sector 59, Golf Course Ext. Road, Gurugram</span>
+            </div>
+          </div>
+
+          <form class="fam-form" id="famEnquiryForm" novalidate>
+            <h3>Book Your Family Event</h3>
+
+            <div class="fam-row-2">
+              <div class="fam-field">
+                <label for="famHostName">Your Name *</label>
+                <input type="text" id="famHostName" name="hostName" placeholder="Full name" required />
+              </div>
+              <div class="fam-field">
+                <label for="famPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="famPhone" name="phone" placeholder="+91 98XXX XXXXX" required />
+              </div>
+            </div>
+
+            <div class="fam-row-2">
+              <div class="fam-field">
+                <label for="famOccasionSelect">Occasion Type</label>
+                <select id="famOccasionSelect" name="occasion">
+                  <option value="birthday">Kids / Milestone Birthday</option>
+                  <option value="reunion">Grand Family Reunion</option>
+                  <option value="anniversary">Anniversary / Brunch</option>
+                  <option value="prewedding">Haldi / Mehndi / Baby Shower</option>
+                </select>
+              </div>
+              <div class="fam-field">
+                <label for="famGuests">Expected Guests</label>
+                <select id="famGuests" name="guests">
+                  <option value="15-30">15 – 30 Guests</option>
+                  <option value="30-60">30 – 60 Guests</option>
+                  <option value="60-120">60 – 120 Guests</option>
+                  <option value="120+">120+ Guests</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="fam-row-2">
+              <div class="fam-field">
+                <label for="famDate">Preferred Date</label>
+                <input type="date" id="famDate" name="date" />
+              </div>
+              <div class="fam-field">
+                <label for="famEmail">Email (Optional)</label>
+                <input type="email" id="famEmail" name="email" placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="fam-field">
+              <label for="famNotes">Decor, Cake &amp; Custom Notes</label>
+              <textarea id="famNotes" name="notes" rows="3" placeholder="Tell us about theme colours, cake table, or elder seating needs..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-fam-primary">
+              <span>Request Celebration Quote</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <div class="fam-form-status" id="famFormStatus" hidden role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FULL WILDVADI FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="zones.html">Zones</a></li>
+          <li><a href="wildvadi.html">Wildvadi</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="school-college-events.html">School &amp; College Events</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="family-events.html">Family &amp; Birthdays</a></li>
+          <li><a href="group-booking.html">Group Booking</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help Centre</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana - 122002.</p>
+    </div>
+  </footer>
+
+  <script src="family-events.js"></script>
+</body>
+</html>
