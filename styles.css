@@ -17,7 +17,7 @@
   --ink-dark: #193e2a;
   --ink-muted: #526459;
 
-  --font-display: 'Fredoka', 'Baloo 2', cursive, sans-serif;
+  --font-display: 'Nunito', sans-serif;
   --font-serif: 'Lora', Georgia, serif;
   --font-script: 'Caveat', cursive;
   --font-body: 'Nunito', sans-serif;
@@ -36,10 +36,25 @@ html {
 body {
   margin: 0;
   font-family: var(--font-body);
+  font-weight: 400;
   color: var(--ink-dark);
   background: #fffdf7;
   overflow-x: hidden;
   line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display) !important;
+  font-weight: 600 !important;
+}
+
+p {
+  font-weight: 400 !important;
 }
 
 img {
@@ -129,7 +144,7 @@ a {
   background: linear-gradient(135deg, #ffdb39, #f3b91a);
   color: var(--night-navy);
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 600;
   font-size: 0.94rem;
   box-shadow: 0 6px 18px rgba(233, 181, 27, 0.28);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
@@ -271,7 +286,7 @@ a {
   margin: 18px 0 24px;
   color: #31483a;
   font-size: clamp(1rem, 1.5vw, 1.2rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.5;
 }
 
@@ -292,7 +307,7 @@ a {
   border-radius: 999px;
   font-family: var(--font-display);
   font-size: 0.95rem;
-  font-weight: 700;
+  font-weight: 600;
   transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
 }
 
@@ -3174,7 +3189,7 @@ a {
 .nav-links .nav-dropdown-trigger {
   color: #173c27;
   font-size: 0.9rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .btn-book-nav {
@@ -4702,5 +4717,108 @@ a {
 @media (min-width: 761px) and (max-width: 980px) {
   .nav-links .nav-dropdown-trigger {
     font-size: 0.72rem;
+  }
+}
+
+/* ================= FIXED CONTACT AND ENQUIRY ACTIONS ================= */
+.site-contact-dock {
+  position: fixed;
+  z-index: 1100;
+  top: 50%;
+  right: 18px;
+  display: grid;
+  justify-items: end;
+  gap: 10px;
+  transform: translateY(-50%);
+}
+
+.site-contact-dock__link {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 10px;
+  color: #184a27;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.site-contact-dock__label {
+  padding: 10px 15px;
+  border: 1px solid rgba(24, 74, 39, 0.12);
+  border-radius: 999px;
+  background: #fffdf6;
+  box-shadow: 0 8px 24px rgba(15, 42, 24, 0.16);
+  white-space: nowrap;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.site-contact-dock__icon {
+  display: grid;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  background: #184a27;
+  box-shadow: 0 8px 24px rgba(15, 42, 24, 0.22);
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.site-contact-dock__icon svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.site-contact-dock__link--whatsapp .site-contact-dock__icon {
+  background: #168c4a;
+}
+
+.site-contact-dock__link:hover .site-contact-dock__label,
+.site-contact-dock__link:focus-visible .site-contact-dock__label {
+  transform: translateX(-3px);
+  box-shadow: 0 12px 30px rgba(15, 42, 24, 0.22);
+}
+
+.site-contact-dock__link:hover .site-contact-dock__icon,
+.site-contact-dock__link:focus-visible .site-contact-dock__icon {
+  transform: scale(1.06);
+  box-shadow: 0 12px 30px rgba(15, 42, 24, 0.28);
+}
+
+.site-contact-dock__link:focus-visible {
+  outline: 3px solid #f5ab1d;
+  outline-offset: 4px;
+  border-radius: 999px;
+}
+
+@media (max-width: 760px) {
+  .site-contact-dock {
+    right: 10px;
+    gap: 8px;
+  }
+
+  .site-contact-dock__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+  }
+
+  .site-contact-dock__icon {
+    flex-basis: 46px;
+    width: 46px;
+    height: 46px;
   }
 }

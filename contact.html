@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Contact WildVadi Adventure Park in Sector 59, Gurugram. Find the address, opening hours, phone and email." />
+  <meta name="description" content="Contact WildVadi Adventure Park in Sector 59, Gurugram. Find our address and opening hours, or send an enquiry to the park team." />
   <title>Contact &amp; Directions | WildVadi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="inner-pages.css" />
 </head>
@@ -17,9 +17,9 @@
       <a href="index.html" class="brand-logo" aria-label="WildVadi Home"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" /></a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="zones.html">Zones</a></li><li><a href="wildvadi.html">Wildvadi</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="group-booking.html">Group Booking</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html" aria-current="page">Contact Us</a></li>
+        <li><a href="zones.html">Zones</a></li><li><a href="tickets-offers.html">Tickets &amp; Offers</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html" aria-current="page">Contact Us</a></li>
       </ul>
-      <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer" class="btn-book-nav"><span>Book Now</span><span aria-hidden="true">↗</span></a>
+      <a href="tickets-offers.html" class="btn-book-nav"><span>Book Now</span><span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
@@ -38,22 +38,73 @@
       </div>
     </section>
 
-    <section class="inner-section inner-section--white">
+    <section class="contact-photo-section" aria-label="Scenes at WildVadi">
+      <img src="assets/family-meadow.jpg" alt="Family enjoying the open meadow at WildVadi" loading="lazy" />
+    </section>
+
+    <section class="inner-section" id="contact-enquiry" aria-labelledby="contact-enquiry-heading">
       <div class="inner-content">
-        <div class="inner-section-head"><div><p class="inner-eyebrow">Plan the practical bits</p><h2>Everything you need<br />to find us.</h2></div><p>WildVadi is on Golf Course Extension Road in Sector 59, Gurugram. Check the details below before setting out.</p></div>
-        <div class="contact-layout">
-          <article class="contact-panel contact-panel--dark">
-            <h2>Talk to a real person.</h2>
-            <div class="contact-detail"><span>Call</span><a href="tel:+919599595678">+91 959 959 5678</a></div>
-            <div class="contact-detail"><span>Email</span><a href="mailto:info@wildvadi.com">info@wildvadi.com</a></div>
-            <div class="contact-detail"><span>Opening hours</span><address>Monday–Sunday<br />9:00 AM–6:00 PM</address></div>
-          </article>
-          <article class="contact-panel">
-            <h2>Find the park.</h2>
-            <div class="contact-detail"><span>Address</span><address>Golf Course Extension Road, Sector 59, Bandhwari, Gurugram, Haryana 122002</address></div>
-            <a class="inner-button inner-button--lime" href="https://maps.google.com/?q=WildVadi+Adventure+Park+Gurugram" target="_blank" rel="noopener noreferrer">Open directions ↗</a>
-            <img class="contact-image" src="https://www.wildvadi.com/assets/images/gallery/5.jpeg" alt="Outdoor scene at WildVadi" loading="lazy" />
-          </article>
+        <div class="inner-section-head">
+          <div>
+            <p class="inner-eyebrow">Tell us what you’re planning</p>
+            <h2 id="contact-enquiry-heading">Send an enquiry.</h2>
+          </div>
+          <p>Questions about tickets, group visits or a special celebration? Share a few details and we’ll help you plan your day.</p>
+        </div>
+        <div class="contact-enquiry-layout">
+          <aside class="contact-panel contact-panel--dark contact-enquiry-prompt">
+            <p class="contact-enquiry-kicker">A real person is ready to help</p>
+            <h2>Let’s make your day out easy.</h2>
+            <p>Tell us what you have in mind. The WildVadi team can help with visit details, celebrations and group plans.</p>
+            <div class="contact-detail">
+              <span>Call the park</span>
+              <a href="tel:+919599595678">+91 959 959 5678</a>
+            </div>
+            <div class="contact-detail">
+              <span>Email</span>
+              <a href="mailto:info@wildvadi.com">info@wildvadi.com</a>
+            </div>
+            <div class="contact-enquiry-location">
+              <h3>Find the park.</h3>
+              <address>Golf Course Extension Road, Sector 59, Bandhwari, Gurugram, Haryana 122002</address>
+              <a class="inner-button inner-button--lime" href="https://maps.google.com/?q=WildVadi+Adventure+Park+Gurugram" target="_blank" rel="noopener noreferrer">Open directions ↗</a>
+            </div>
+          </aside>
+          <form class="contact-panel contact-enquiry-form" id="contactEnquiryForm" action="mailto:info@wildvadi.com" method="post" enctype="text/plain">
+            <h3>Your enquiry</h3>
+            <div class="contact-enquiry-fields">
+              <label class="contact-enquiry-field" for="contactEnquiryName">
+                Full name *
+                <input id="contactEnquiryName" name="name" type="text" autocomplete="name" maxlength="100" required />
+              </label>
+              <label class="contact-enquiry-field" for="contactEnquiryEmail">
+                Email address *
+                <input id="contactEnquiryEmail" name="email" type="email" autocomplete="email" maxlength="254" required />
+              </label>
+              <label class="contact-enquiry-field" for="contactEnquiryPhone">
+                Phone / WhatsApp
+                <input id="contactEnquiryPhone" name="phone" type="tel" autocomplete="tel" maxlength="24" />
+              </label>
+              <label class="contact-enquiry-field" for="contactEnquiryType">
+                What’s it about? *
+                <select id="contactEnquiryType" name="enquiryType" required>
+                  <option value="" selected disabled>Choose a topic</option>
+                  <option>Tickets &amp; offers</option>
+                  <option>Family celebration</option>
+                  <option>Corporate outing</option>
+                  <option>School or college visit</option>
+                  <option>Other question</option>
+                </select>
+              </label>
+              <label class="contact-enquiry-field contact-enquiry-field--wide" for="contactEnquiryMessage">
+                How can we help? *
+                <textarea id="contactEnquiryMessage" name="message" rows="5" maxlength="1200" required></textarea>
+              </label>
+            </div>
+            <p class="contact-enquiry-note">Submitting opens your email app with the enquiry details. Review and send the message to complete your enquiry.</p>
+            <button class="inner-button inner-button--lime contact-enquiry-submit" type="submit">Continue in email <span aria-hidden="true">↗</span></button>
+            <p class="contact-enquiry-status" id="contactEnquiryStatus" role="status" aria-live="polite" hidden></p>
+          </form>
         </div>
       </div>
     </section>
@@ -61,20 +112,84 @@
     <section class="inner-section">
       <div class="inner-content editorial-band">
         <div><p class="inner-eyebrow">Bringing a group?</p><h2>Let’s plan it together.</h2></div>
-        <div><p>For school outings, corporate days and family events, share what you have in mind with the park team.</p><div class="inner-actions"><a class="inner-button" href="group-booking.html">Group booking details ↗</a><a class="inner-button inner-button--lime" href="mailto:info@wildvadi.com">Email WildVadi</a></div></div>
+        <div><p>For school outings, corporate days and family events, share what you have in mind with the park team.</p><div class="inner-actions"><a class="inner-button" href="mailto:info@wildvadi.com?subject=Group%20booking%20enquiry">Enquire about group bookings ↗</a><a class="inner-button inner-button--lime" href="mailto:info@wildvadi.com">Email WildVadi</a></div></div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer inner-footer">
+    <footer class="site-footer">
     <div class="container footer-grid">
-      <div class="footer-brand"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" /><p>Fresh air, open space and adventures worth sharing.</p></div>
-      <div class="footer-col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="zones.html">Zones</a></li><li><a href="wildvadi.html">Wildvadi</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
-      <div class="footer-col"><h4>Plan your visit</h4><ul><li><a href="group-booking.html">Group Booking</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html" aria-current="page">Contact Us</a></li></ul></div>
-      <div class="footer-col"><h4>Say hello</h4><ul><li><a href="tel:+919599595678">+91 959 959 5678</a></li><li><a href="mailto:info@wildvadi.com">info@wildvadi.com</a></li></ul></div>
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul>
+          <li><a href="index.html#top">Home</a></li>
+          <li><a href="zones.html">Zones</a></li>
+          <li><a href="wildvadi.html">Wildvadi</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+          <li><a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer">Food
+              Menu</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="school-college-events.html">School Picnics</a></li>
+          <li><a href="family-events.html">Birthday Celebrations</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="school-college-events.html">College Outings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help Centre</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="https://www.wildvadi.com/faq" target="_blank" rel="noopener noreferrer">FAQs</a></li>
+          <li><a href="https://www.wildvadi.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms
+              and Conditions</a></li>
+          <li><a href="https://www.wildvadi.com/safety-policies" target="_blank" rel="noopener noreferrer">Safety
+              Policies</a></li>
+          <li><a href="https://www.wildvadi.com/dmrc" target="_blank" rel="noopener noreferrer">DMRC</a> / <a
+              href="https://www.wildvadi.com/taxi" target="_blank" rel="noopener noreferrer">Taxi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank"
+              rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank"
+              rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom"><p>© WildVadi Adventure Park · Gurugram, Haryana</p></div>
+    <div class="footer-bottom">
+      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana -
+        122002.</p>
+    </div>
   </footer>
+  <aside class="site-contact-dock" aria-label="Quick contact links">
+    <a class="site-contact-dock__link site-contact-dock__link--whatsapp" href="https://wa.me/919599595678?text=Hi%20WildVadi%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with WildVadi on WhatsApp">
+      <span class="site-contact-dock__label">WhatsApp</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z" /><path d="M9 8.5c.3 2 2.2 3.9 4.2 4.2l1.2-1.1 2 1c-.2 1.4-1.2 2.3-2.7 2.2-3.5-.3-6.1-3-6.4-6.4-.1-1.5.8-2.5 2.2-2.7l1 2L9 8.5Z" /></svg></span>
+    </a>
+    <a class="site-contact-dock__link site-contact-dock__link--email" href="mailto:info@wildvadi.com?subject=WildVadi%20Enquiry" aria-label="Email WildVadi">
+      <span class="site-contact-dock__label">Email</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17z" /><path d="m4 7 8 6 8-6" /></svg></span>
+    </a>
+  </aside>
   <script src="inner-pages.js"></script>
 </body>
 </html>

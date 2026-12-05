@@ -3,77 +3,299 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Browse moments from the rides, activities and outdoor experiences at WildVadi Adventure Park." />
-  <title>Photo Gallery | WildVadi</title>
+  <meta name="description" content="Explore rides, indoor and outdoor games, park zones and food at WildVadi Adventure Park through our photo gallery." />
+  <title>WildVadi Photo Gallery | Rides, Games &amp; Food</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="inner-pages.css" />
 </head>
 <body class="inner-page page-gallery">
-  <header class="site-header">
+  <header class="site-header" id="top">
     <nav class="nav-container" aria-label="Primary navigation">
-      <a href="index.html" class="brand-logo" aria-label="WildVadi Home"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" /></a>
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+        <span class="brand-wordmark" aria-hidden="true">WildVadi</span>
+      </a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="zones.html">Zones</a></li><li><a href="wildvadi.html">Wildvadi</a></li><li><a href="gallery.html" aria-current="page">Gallery</a></li><li><a href="group-booking.html">Group Booking</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact Us</a></li>
+        <li><a href="zones.html">Zones <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li><a href="zones.html#zone-list">Attractions <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Group Outings <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="family-events.html" target="_blank" rel="noopener noreferrer">Family Events</a></li>
+            <li><a href="corporate-events.html" target="_blank" rel="noopener noreferrer">Corporate Events</a></li>
+            <li><a href="school-college-events.html" target="_blank" rel="noopener noreferrer">School &amp; College Events</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer" class="btn-book-nav"><span>Book Now</span><span aria-hidden="true">↗</span></a>
+      <a href="tickets-offers.html" class="btn-book-nav">
+        <span>Book Tickets</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </a>
     </nav>
   </header>
 
   <main>
-    <section class="gallery-masthead">
-      <div class="gallery-masthead-copy">
-        <p class="inner-eyebrow">Little snapshots, big days</p>
-        <h1>WildVadi<br /><em>in frames.</em></h1>
+    <section class="gallery-hero" aria-labelledby="gallery-hero-heading">
+      <div class="gallery-banner-wall" aria-hidden="true">
+        <img src="https://www.wildvadi.com/assets/images/gallery/1.jpeg" alt="" fetchpriority="high" />
+        <img src="https://www.wildvadi.com/assets/images/gallery/2.jpeg" alt="" />
+        <img src="https://www.wildvadi.com/assets/images/gallery/3.jpeg" alt="" />
+        <img src="https://www.wildvadi.com/assets/images/gallery/6.jpeg" alt="" />
+        <img src="https://www.wildvadi.com/assets/images/gallery/7.jpeg" alt="" />
+        <img src="https://www.wildvadi.com/assets/images/gallery/10.jpeg" alt="" />
+        <img src="https://www.wildvadi.com/assets/images/gallery/11.jpeg" alt="" />
+        <img src="https://www.wildvadi.com/assets/images/gallery/14.jpeg" alt="" />
+        <img src="assets/hero-zipline.jpg" alt="" />
+        <img src="assets/adv-action-play.jpg" alt="" />
+        <img src="https://www.wildvadi.com/assets/images/final-splash-zone.jpg" alt="" />
+        <img src="assets/food-chole.jpg" alt="" />
       </div>
-      <div class="gallery-masthead-note">
-        <span class="gallery-masthead-count">01 — 16</span>
-        <p>Every frame holds a different kind of day. Select a photo to bring the moment closer.</p>
-        <a href="#photo-wall" aria-label="Scroll to gallery photos">↓</a>
+      <div class="gallery-banner-shade" aria-hidden="true"></div>
+      <div class="gallery-hero-copy">
+        <h1 id="gallery-hero-heading">Gallery</h1>
       </div>
     </section>
 
-    <section class="inner-section inner-section--white" id="photo-wall">
+    <nav class="gallery-category-nav" aria-label="Gallery categories">
+      <a class="is-active" href="#all-photos"><span aria-hidden="true">▦</span> All Photos</a>
+      <a href="#zones-story"><span aria-hidden="true">↗</span> Rides &amp; Zones</a>
+      <a href="#activities-story"><span aria-hidden="true">✦</span> Activities</a>
+      <a href="#food-story"><span aria-hidden="true">✳</span> Food &amp; Dining</a>
+      <a href="#special-story"><span aria-hidden="true">★</span> Special Moments</a>
+    </nav>
+
+    <section class="gallery-section gallery-moments-section" id="all-photos" aria-labelledby="gallery-moments-heading">
       <div class="inner-content">
-        <div class="gallery-toolbar"><span>Activity gallery</span><span>Tap any frame to zoom ↗</span></div>
-        <div class="photo-mosaic">
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/1.jpeg" aria-label="Open park photo 1"><img src="https://www.wildvadi.com/assets/images/gallery/1.jpeg" alt="WildVadi park moment 1" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/2.jpeg" aria-label="Open park photo 2"><img src="https://www.wildvadi.com/assets/images/gallery/2.jpeg" alt="WildVadi park moment 2" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/3.jpeg" aria-label="Open park photo 3"><img src="https://www.wildvadi.com/assets/images/gallery/3.jpeg" alt="WildVadi park moment 3" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/4.jpeg" aria-label="Open park photo 4"><img src="https://www.wildvadi.com/assets/images/gallery/4.jpeg" alt="WildVadi park moment 4" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/5.jpeg" aria-label="Open park photo 5"><img src="https://www.wildvadi.com/assets/images/gallery/5.jpeg" alt="WildVadi park moment 5" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/6.jpeg" aria-label="Open park photo 6"><img src="https://www.wildvadi.com/assets/images/gallery/6.jpeg" alt="WildVadi park moment 6" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/7.jpeg" aria-label="Open park photo 7"><img src="https://www.wildvadi.com/assets/images/gallery/7.jpeg" alt="WildVadi park moment 7" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/8.jpeg" aria-label="Open park photo 8"><img src="https://www.wildvadi.com/assets/images/gallery/8.jpeg" alt="WildVadi park moment 8" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/9.jpeg" aria-label="Open park photo 9"><img src="https://www.wildvadi.com/assets/images/gallery/9.jpeg" alt="WildVadi park moment 9" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/10.jpeg" aria-label="Open park photo 10"><img src="https://www.wildvadi.com/assets/images/gallery/10.jpeg" alt="WildVadi park moment 10" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/11.jpeg" aria-label="Open park photo 11"><img src="https://www.wildvadi.com/assets/images/gallery/11.jpeg" alt="WildVadi park moment 11" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/12.jpeg" aria-label="Open park photo 12"><img src="https://www.wildvadi.com/assets/images/gallery/12.jpeg" alt="WildVadi park moment 12" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/13.jpeg" aria-label="Open park photo 13"><img src="https://www.wildvadi.com/assets/images/gallery/13.jpeg" alt="WildVadi park moment 13" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/14.jpeg" aria-label="Open park photo 14"><img src="https://www.wildvadi.com/assets/images/gallery/14.jpeg" alt="WildVadi park moment 14" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/15.jpeg" aria-label="Open park photo 15"><img src="https://www.wildvadi.com/assets/images/gallery/15.jpeg" alt="WildVadi park moment 15" loading="lazy" /></button>
-          <button type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/16.jpeg" aria-label="Open park photo 16"><img src="https://www.wildvadi.com/assets/images/gallery/16.jpeg" alt="WildVadi park moment 16" loading="lazy" /></button>
+        <div class="gallery-section-heading">
+          <div>
+            <h2 id="gallery-moments-heading">Every frame tells<br /><em>a little story.</em></h2>
+          </div>
+        </div>
+        <div class="gallery-moments-grid">
+          <button class="gallery-moment-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/1.jpeg" data-gallery-caption="Find your game face and give a new challenge a try." aria-label="View an outdoor park activity" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/1.jpeg" alt="Visitors enjoying an outdoor activity at the park" loading="lazy" /></button>
+          <button class="gallery-moment-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/2.jpeg" data-gallery-caption="A little balance, a lot of cheering." aria-label="View the high ropes activity" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/2.jpeg" alt="Guest balancing on an elevated ropes activity" loading="lazy" /></button>
+          <button class="gallery-moment-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/3.jpeg" data-gallery-caption="A quick table game while the crew catches its breath." aria-label="View indoor table games" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/3.jpeg" alt="Guests playing an indoor table game at WildVadi" loading="lazy" /></button>
+          <button class="gallery-moment-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/4.jpeg" data-gallery-caption="A hands-on moment to make something of your own." aria-label="View a creative activity" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/4.jpeg" alt="Guests enjoying a hands-on creative activity" loading="lazy" /></button>
+          <button class="gallery-moment-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/5.jpeg" data-gallery-caption="Plenty of room for the whole crew." aria-label="View the park grounds" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/5.jpeg" alt="Open green spaces at WildVadi" loading="lazy" /></button>
+          <button class="gallery-moment-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/6.jpeg" data-gallery-caption="Get the gang together for a little friendly competition." aria-label="View an outdoor target game" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/6.jpeg" alt="Guest taking part in an outdoor target activity" loading="lazy" /></button>
+          <button class="gallery-moment-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/7.jpeg" data-gallery-caption="Good games are even better with friends." aria-label="View friends playing together" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/7.jpeg" alt="Friends gathering for an outdoor game" loading="lazy" /></button>
+          <button class="gallery-moment-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/8.jpeg" data-gallery-caption="Every corner has room for a new favourite." aria-label="View a sunny day at WildVadi" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/8.jpeg" alt="A sunny day out at WildVadi" loading="lazy" /></button>
         </div>
       </div>
     </section>
+
+    <section class="gallery-section gallery-zones-section" id="zones-story" aria-labelledby="gallery-zones-heading">
+      <div class="inner-content">
+        <div class="gallery-section-heading">
+          <div>
+            <h2 id="gallery-zones-heading">Find your<br /><em>happy place.</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-slider gallery-feature-slider" data-gallery-slider="feature" aria-label="Rides and park zones">
+          <div class="gallery-slider-viewport" data-gallery-viewport>
+            <div class="gallery-slider-track" data-gallery-track>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="assets/hero-zipline.jpg" data-gallery-caption="Catch the treetop view on a zipline adventure." aria-label="View the Flying Fox zipline"><img src="assets/hero-zipline.jpg" alt="Guest riding the Flying Fox zipline over the trees" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>Catch the sky</span><h3>There is a view up here.</h3></div>
+              </article>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/opt/sky-cycle.webp" data-gallery-caption="A little balance, a lot of cheering." aria-label="View the sky cycle ride"><img src="https://www.wildvadi.com/assets/images/opt/sky-cycle.webp" alt="Sky cycling above the park" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>Up in the air</span><h3>Find a new point of view.</h3></div>
+              </article>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/9.jpeg" data-gallery-caption="A colourful safari ride makes the long way round the best way." aria-label="View the safari ride"><img src="https://www.wildvadi.com/assets/images/gallery/9.jpeg" alt="Decorated safari cart at WildVadi" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>Safari time</span><h3>Take the long way round.</h3></div>
+              </article>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/10.jpeg" data-gallery-caption="One more round, with everyone on board." aria-label="View a colourful park ride"><img src="https://www.wildvadi.com/assets/images/gallery/10.jpeg" alt="Guests enjoying a colourful amusement ride" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>One more round</span><h3>Make room for another ride.</h3></div>
+              </article>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/final-splash-zone.jpg" data-gallery-caption="Cool off and let the splash-zone fun begin." aria-label="View the splash zone"><img src="https://www.wildvadi.com/assets/images/final-splash-zone.jpg" alt="Guests having fun in the splash zone" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>Splash &amp; chill</span><h3>Make a little wave.</h3></div>
+              </article>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/opt/tripp.webp" data-gallery-caption="A new trail is waiting for you to take the wheel." aria-label="View the ATV trail"><img src="https://www.wildvadi.com/assets/images/opt/tripp.webp" alt="ATV ready for an off-road trail ride" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>Take the wild route</span><h3>Ready for a little detour?</h3></div>
+              </article>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/opt/final-mini-safari-2.webp" data-gallery-caption="Slow down and explore the greener side of the park." aria-label="View the mini safari"><img src="https://www.wildvadi.com/assets/images/opt/final-mini-safari-2.webp" alt="Mini safari experience among the park greenery" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>Into the wild</span><h3>A little closer to nature.</h3></div>
+              </article>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="assets/family-meadow.jpg" data-gallery-caption="Take a breather, spread out and enjoy the open air." aria-label="View the family meadow"><img src="assets/family-meadow.jpg" alt="Family relaxing together in a sunny meadow" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>Make yourself at home</span><h3>Find a softer pace.</h3></div>
+              </article>
+              <article class="gallery-feature-slide">
+                <button class="gallery-feature-image" type="button" data-gallery-image="assets/cta-sunset-forest.jpg" data-gallery-caption="Stay for the golden-hour glow across the park." aria-label="View the park at sunset"><img src="assets/cta-sunset-forest.jpg" alt="Golden-hour sunset over the WildVadi adventure park" loading="lazy" /><span>View this moment <span aria-hidden="true">↗</span></span></button>
+                <div class="gallery-feature-copy"><span>Until next time</span><h3>Stay for the golden hour.</h3></div>
+              </article>
+            </div>
+          </div>
+          <div class="gallery-slider-controls">
+            <button type="button" data-gallery-prev aria-label="Previous park zone">←</button>
+            <output data-gallery-counter aria-live="polite">01 / 09</output>
+            <span class="gallery-slider-progress" aria-hidden="true"><span data-gallery-progress></span></span>
+            <button type="button" data-gallery-next aria-label="Next park zone">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section gallery-activities-section" id="activities-story" aria-labelledby="gallery-activities-heading">
+      <div class="inner-content">
+        <div class="gallery-section-heading">
+          <div>
+            <h2 id="gallery-activities-heading">Big game energy.<br /><em>All-day memories.</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-slider gallery-card-slider" data-gallery-slider="cards" aria-label="Indoor and outdoor activities">
+          <div class="gallery-slider-viewport" data-gallery-viewport>
+            <div class="gallery-slider-track" data-gallery-track>
+              <button class="gallery-experience-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/11.jpeg" data-gallery-caption="Keep the rally going while the crew catches its breath." aria-label="View indoor table games" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/11.jpeg" alt="Guests playing table games in a shaded indoor area" loading="lazy" /><span>Indoor games</span><strong>Keep the rally going</strong></button>
+              <button class="gallery-experience-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/12.jpeg" data-gallery-caption="Big teams, big energy, all day long." aria-label="View an outdoor team game" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/12.jpeg" alt="Team taking part in an outdoor group game" loading="lazy" /><span>Team play</span><strong>Bring your whole team</strong></button>
+              <button class="gallery-experience-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/13.jpeg" data-gallery-caption="A little friendly rivalry makes the day." aria-label="View an outdoor challenge" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/13.jpeg" alt="Guests trying an outdoor challenge" loading="lazy" /><span>Outdoor games</span><strong>Give it a shot</strong></button>
+              <button class="gallery-experience-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/gallery/14.jpeg" data-gallery-caption="Reach a little higher and cheer each other on." aria-label="View the climbing activity" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/gallery/14.jpeg" alt="Kids enjoying a climbing activity" loading="lazy" /><span>Outdoor games</span><strong>Reach for it</strong></button>
+              <button class="gallery-experience-card" type="button" data-gallery-image="assets/adv-action-play.jpg" data-gallery-caption="A whole lot of climbing, sliding and sunny-day play." aria-label="View the outdoor play zone" data-gallery-reveal><img src="assets/adv-action-play.jpg" alt="Kids playing on colourful outdoor slides" loading="lazy" /><span>Outdoor play</span><strong>Play without a plan</strong></button>
+              <button class="gallery-experience-card" type="button" data-gallery-image="https://www.wildvadi.com/assets/images/opt/paingtball.webp" data-gallery-caption="Pick a side, gather your team and make a day of it." aria-label="View the paintball arena" data-gallery-reveal><img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp" alt="Paintball arena ready for a team challenge" loading="lazy" /><span>Team play</span><strong>Squad goals</strong></button>
+              <button class="gallery-experience-card" type="button" data-gallery-image="assets/kids-painted-hands.jpg" data-gallery-caption="A little colour makes every memory brighter." aria-label="View a creative activity" data-gallery-reveal><img src="assets/kids-painted-hands.jpg" alt="Kids showing off colourful hand-painted designs" loading="lazy" /><span>Make &amp; create</span><strong>Colour outside the lines</strong></button>
+            </div>
+          </div>
+          <div class="gallery-slider-controls">
+            <button type="button" data-gallery-prev aria-label="Previous activity">←</button>
+            <output data-gallery-counter aria-live="polite">01 / 07</output>
+            <span class="gallery-slider-progress" aria-hidden="true"><span data-gallery-progress></span></span>
+            <button type="button" data-gallery-next aria-label="Next activity">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section gallery-food-section" id="food-story" aria-labelledby="gallery-food-heading">
+      <div class="inner-content">
+        <div class="gallery-section-heading">
+          <div>
+            <h2 id="gallery-food-heading">Good food.<br /><em>Great company.</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-food-grid">
+          <button class="gallery-food-card gallery-food-card--feature" type="button" data-gallery-image="assets/food-chole.jpg" data-gallery-caption="Refuel with hot chole bhature, served fresh." aria-label="View chole bhature" data-gallery-reveal><img src="assets/food-chole.jpg" alt="Freshly served chole bhature at WildVadi" loading="lazy" /><span>Fresh from the kitchen</span><strong>Chole bhature break</strong></button>
+          <button class="gallery-food-card" type="button" data-gallery-image="assets/food-paneer.jpg" data-gallery-caption="Gather round for a hearty, satisfying meal." aria-label="View the paneer meal" data-gallery-reveal><img src="assets/food-paneer.jpg" alt="Paneer meal served at WildVadi" loading="lazy" /><span>Time to gather</span><strong>Time for a feast</strong></button>
+          <button class="gallery-food-card" type="button" data-gallery-image="assets/food-golgappa.jpg" data-gallery-caption="Crispy, tangy and made for sharing." aria-label="View golgappa chaat" data-gallery-reveal><img src="assets/food-golgappa.jpg" alt="Golgappa chaat ready to enjoy" loading="lazy" /><span>A little street-side magic</span><strong>Chaat o'clock</strong></button>
+          <button class="gallery-food-card" type="button" data-gallery-image="assets/food-jalebi.jpg" data-gallery-caption="Save a little room for warm, crispy jalebi." aria-label="View jalebi" data-gallery-reveal><img src="assets/food-jalebi.jpg" alt="Fresh jalebi dessert" loading="lazy" /><span>One for the road</span><strong>Sweet finish</strong></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-special-section" id="special-story" aria-labelledby="gallery-special-heading">
+      <div class="inner-content gallery-special-layout">
+        <div class="gallery-special-copy">
+          <h2 id="gallery-special-heading">More than a park<br />— it’s an <em>experience.</em></h2>
+        </div>
+        <div class="gallery-polaroid-wall" aria-label="Memories from WildVadi">
+          <figure class="gallery-polaroid gallery-polaroid--one"><img src="https://www.wildvadi.com/assets/images/gallery/9.jpeg" alt="Decorated safari cart at WildVadi" loading="lazy" /></figure>
+          <figure class="gallery-polaroid gallery-polaroid--two"><img src="https://www.wildvadi.com/assets/images/gallery/7.jpeg" alt="Friends gathering for an outdoor game" loading="lazy" /></figure>
+          <figure class="gallery-polaroid gallery-polaroid--three"><img src="assets/family-meadow.jpg" alt="Family relaxing together in a sunny meadow" loading="lazy" /></figure>
+          <figure class="gallery-polaroid gallery-polaroid--four"><img src="assets/kids-painted-hands.jpg" alt="Kids showing off colourful hand-painted designs" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
     <dialog class="gallery-lightbox" id="galleryLightbox" aria-label="Expanded park photo">
       <button type="button" data-gallery-close aria-label="Close photo">&times;</button>
       <img id="galleryLightboxImage" src="" alt="" />
+      <p class="gallery-lightbox-caption" id="galleryLightboxCaption"></p>
     </dialog>
   </main>
 
-  <footer class="site-footer inner-footer">
+    <footer class="site-footer">
     <div class="container footer-grid">
-      <div class="footer-brand"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" /><p>Fresh air, open space and adventures worth sharing.</p></div>
-      <div class="footer-col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="zones.html">Zones</a></li><li><a href="wildvadi.html">Wildvadi</a></li><li><a href="gallery.html" aria-current="page">Gallery</a></li></ul></div>
-      <div class="footer-col"><h4>Plan your visit</h4><ul><li><a href="group-booking.html">Group Booking</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
-      <div class="footer-col"><h4>Say hello</h4><ul><li><a href="tel:+919599595678">+91 959 959 5678</a></li><li><a href="mailto:info@wildvadi.com">info@wildvadi.com</a></li></ul></div>
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul>
+          <li><a href="index.html#top">Home</a></li>
+          <li><a href="zones.html">Zones</a></li>
+          <li><a href="wildvadi.html">Wildvadi</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+          <li><a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer">Food
+              Menu</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="school-college-events.html">School Picnics</a></li>
+          <li><a href="family-events.html">Birthday Celebrations</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="school-college-events.html">College Outings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help Centre</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="https://www.wildvadi.com/faq" target="_blank" rel="noopener noreferrer">FAQs</a></li>
+          <li><a href="https://www.wildvadi.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms
+              and Conditions</a></li>
+          <li><a href="https://www.wildvadi.com/safety-policies" target="_blank" rel="noopener noreferrer">Safety
+              Policies</a></li>
+          <li><a href="https://www.wildvadi.com/dmrc" target="_blank" rel="noopener noreferrer">DMRC</a> / <a
+              href="https://www.wildvadi.com/taxi" target="_blank" rel="noopener noreferrer">Taxi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank"
+              rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank"
+              rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom"><p>© WildVadi Adventure Park · Gurugram, Haryana</p></div>
+    <div class="footer-bottom">
+      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana -
+        122002.</p>
+    </div>
   </footer>
+  <aside class="site-contact-dock" aria-label="Quick contact links">
+    <a class="site-contact-dock__link site-contact-dock__link--whatsapp" href="https://wa.me/919599595678?text=Hi%20WildVadi%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with WildVadi on WhatsApp">
+      <span class="site-contact-dock__label">WhatsApp</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z" /><path d="M9 8.5c.3 2 2.2 3.9 4.2 4.2l1.2-1.1 2 1c-.2 1.4-1.2 2.3-2.7 2.2-3.5-.3-6.1-3-6.4-6.4-.1-1.5.8-2.5 2.2-2.7l1 2L9 8.5Z" /></svg></span>
+    </a>
+    <a class="site-contact-dock__link site-contact-dock__link--email" href="mailto:info@wildvadi.com?subject=WildVadi%20Enquiry" aria-label="Email WildVadi">
+      <span class="site-contact-dock__label">Email</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17z" /><path d="m4 7 8 6 8-6" /></svg></span>
+    </a>
+  </aside>
   <script src="inner-pages.js"></script>
 </body>
 </html>

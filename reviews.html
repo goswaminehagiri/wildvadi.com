@@ -3,23 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="See WildVadi's public guest ratings and visit Google or Tripadvisor to read the latest reviews." />
+  <meta name="description" content="Read all seven guest reviews featured by WildVadi, and explore the latest ratings on Google and Tripadvisor." />
   <title>Guest Reviews | WildVadi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="inner-pages.css" />
 </head>
 <body class="inner-page page-reviews">
   <header class="site-header">
     <nav class="nav-container" aria-label="Primary navigation">
-      <a href="index.html" class="brand-logo" aria-label="WildVadi Home"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" /></a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+        <span class="brand-wordmark" aria-hidden="true">WildVadi</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="zones.html">Zones</a></li><li><a href="wildvadi.html">Wildvadi</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="group-booking.html">Group Booking</a></li><li><a href="reviews.html" aria-current="page">Reviews</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact Us</a></li>
+        <li><a href="zones.html">Zones <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li><a href="zones.html#zone-list">Attractions <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Group Outings <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="family-events.html" target="_blank" rel="noopener noreferrer">Family Events</a></li>
+            <li><a href="corporate-events.html" target="_blank" rel="noopener noreferrer">Corporate Events</a></li>
+            <li><a href="school-college-events.html" target="_blank" rel="noopener noreferrer">School &amp; College Events</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer" class="btn-book-nav"><span>Book Now</span><span aria-hidden="true">↗</span></a>
+      <a href="tickets-offers.html" class="btn-book-nav">
+        <span>Book Tickets</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </a>
     </nav>
   </header>
 
@@ -36,16 +61,60 @@
 
     <section class="inner-section inner-section--white">
       <div class="inner-content">
-        <div class="inner-section-head"><div><p class="inner-eyebrow">Public platform snapshots</p><h2>Two places to start.</h2></div><p>Ratings are shown as listed on WildVadi's homepage. Follow the links for up-to-date review counts and guest posts.</p></div>
+        <div class="inner-section-head"><div><p class="inner-eyebrow">Guest feedback at a glance</p><h2>Reviews worth repeating.</h2></div><p>Browse all seven guest reviews featured here. For current platform ratings and complete review histories, visit Google or Tripadvisor.</p></div>
         <div class="review-score-grid">
           <article class="review-score-card"><span>Google reviews · 63 reviews listed</span><strong>4.6</strong><div class="review-stars" aria-label="Five stars">★★★★★</div><a class="inner-button" href="https://shorturl.at/1l2ru" target="_blank" rel="noopener noreferrer">Read on Google ↗</a></article>
           <article class="review-score-card"><span>Tripadvisor · 3 reviews listed</span><strong>5.0</strong><div class="review-stars" aria-label="Five stars">★★★★★</div><a class="inner-button" href="https://www.tripadvisor.in/Attraction_Review-g297615-d33256722-Reviews-Wildvadi_Theme_Park-Gurugram_Gurgaon_Gurgaon_District_Haryana.html" target="_blank" rel="noopener noreferrer">Read on Tripadvisor ↗</a></article>
         </div>
-        <div class="review-themes" aria-label="Common topics in guest feedback">
-          <article class="review-theme"><h3>Lots to try</h3><p>Guest feedback mentions the range of rides, outdoor activities and attractions across the park.</p></article>
-          <article class="review-theme"><h3>Days for all ages</h3><p>Families and school groups describe finding activities that suit different ages and interests.</p></article>
-          <article class="review-theme"><h3>Time well spent</h3><p>Some visitors call out helpful staff and food as part of their day at the park.</p></article>
-        </div>
+        <section class="review-list" aria-labelledby="featured-reviews-heading">
+          <div class="review-list-head">
+            <div>
+              <p class="inner-eyebrow">4 Google · 3 Tripadvisor</p>
+              <h2 id="featured-reviews-heading">In their own words.</h2>
+            </div>
+            <p>These are all seven guest reviews currently featured on WildVadi's homepage. Follow the platform links above for full, up-to-date review collections.</p>
+          </div>
+          <div class="review-card-grid">
+            <article class="review-card review-card--google">
+              <div class="review-card-top"><span class="review-card-source">Google review</span><span class="review-card-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+              <blockquote class="review-card-quote"><p>Wildvadi Theme Park, Gurugram, is a perfect adventure getaway! The zip-lining, rock climbing, and rope courses were thrilling and tested our endurance. The ATV rides and archery added an extra dose of excitement. Swimming pool and rain dance is amazing and has my heart. The park is well-maintained, with friendly staff and great food options. A must-visit for adventure lovers looking for a fun-filled day!</p></blockquote>
+              <div class="review-card-byline"><span class="review-card-avatar" aria-hidden="true">SA</span><div><strong>Shruti Agarwal</strong><span>5 months ago</span></div></div>
+            </article>
+            <article class="review-card review-card--tripadvisor">
+              <div class="review-card-top"><span class="review-card-source">Tripadvisor review</span><span class="review-card-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+              <h3 class="review-card-headline">This place is amazing for a school picnic in Delhi NCR.</h3>
+              <blockquote class="review-card-quote"><p>This place is amazing for a school picnic in Delhi NCR. As a teacher, I appreciated how clean, safe, and engaging the park was. The puppet shows, splash zone, and jungle safari were the kids' favorites!</p></blockquote>
+              <div class="review-card-byline"><span class="review-card-avatar" aria-hidden="true">C</span><div><strong>Cruiser10888635552</strong><span>Jul 2025</span></div></div>
+            </article>
+            <article class="review-card review-card--google">
+              <div class="review-card-top"><span class="review-card-source">Google review</span><span class="review-card-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+              <blockquote class="review-card-quote"><p>Today I visit wildvaid theme park on Gurgaon sec59 ..My experience was so good , today is a fantastic day with lots of fun filled adventures 😜Me nd my hubby enjoyed very much … full paisa vasool 🤘🏻 nd one more thing ..food was ver delicious,🤤 i love it 😍 You go with you family friends and kids also everyone can have fun there I high recommend to go🤘🏻</p></blockquote>
+              <div class="review-card-byline"><span class="review-card-avatar" aria-hidden="true">KD</span><div><strong>Kiran Dagar</strong><span>5 months ago</span></div></div>
+            </article>
+            <article class="review-card review-card--tripadvisor">
+              <div class="review-card-top"><span class="review-card-source">Tripadvisor review</span><span class="review-card-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+              <h3 class="review-card-headline">I love it ❤️</h3>
+              <blockquote class="review-card-quote"><p>A hidden gem for adventure lovers! If you're looking for an adventure park near Gurgaon or Delhi NCR, Wildvadi offers an unbeatable mix of fun, thrill, and nature. Don't miss the sky roller -it's a must-try!</p></blockquote>
+              <div class="review-card-byline"><span class="review-card-avatar" aria-hidden="true">J</span><div><strong>Journey39667174163</strong><span>Jul 2025</span></div></div>
+            </article>
+            <article class="review-card review-card--google">
+              <div class="review-card-top"><span class="review-card-source">Google review</span><span class="review-card-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+              <blockquote class="review-card-quote"><p>My experience was to much good , And I really thankful for the staff members who guide us very excellently. There are lots of activities I have ever seen , Like Zip lines , hanuman zip line , cycle , rolling , and my favourite one colour ball fight and many more ❤️. And the quality of food 😍 I really love it . I suggest the all of that must have to visit in this adventure park ( wildvadi park ) and share your experience.</p></blockquote>
+              <div class="review-card-byline"><span class="review-card-avatar" aria-hidden="true">VG</span><div><strong>Vikash Goswami</strong><span>4 months ago</span></div></div>
+            </article>
+            <article class="review-card review-card--google">
+              <div class="review-card-top"><span class="review-card-source">Google review</span><span class="review-card-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+              <blockquote class="review-card-quote"><p>Let the little ones run free in a jungle-themed play area filled with slides, sand pits, and painting activities. It's the ultimate playground for your young adventurers!</p></blockquote>
+              <div class="review-card-byline"><span class="review-card-avatar" aria-hidden="true">DK</span><div><strong>Dharmendra Kumar</strong><span>2 weeks ago</span></div></div>
+            </article>
+            <article class="review-card review-card--tripadvisor">
+              <div class="review-card-top"><span class="review-card-source">Tripadvisor review</span><span class="review-card-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+              <h3 class="review-card-headline">Nice</h3>
+              <blockquote class="review-card-quote"><p>The best adventure park in Gurgaon where we can visit with family and enjoy the best place family for best enjoy and life and we can enjoy so many adventures park</p></blockquote>
+              <div class="review-card-byline"><span class="review-card-avatar" aria-hidden="true">SC</span><div><strong>Sumit C</strong><span>Jul 2025</span></div></div>
+            </article>
+          </div>
+        </section>
       </div>
     </section>
 
@@ -57,15 +126,79 @@
     </section>
   </main>
 
-  <footer class="site-footer inner-footer">
+    <footer class="site-footer">
     <div class="container footer-grid">
-      <div class="footer-brand"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" /><p>Fresh air, open space and adventures worth sharing.</p></div>
-      <div class="footer-col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="zones.html">Zones</a></li><li><a href="wildvadi.html">Wildvadi</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
-      <div class="footer-col"><h4>Plan your visit</h4><ul><li><a href="group-booking.html">Group Booking</a></li><li><a href="reviews.html" aria-current="page">Reviews</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
-      <div class="footer-col"><h4>Say hello</h4><ul><li><a href="tel:+919599595678">+91 959 959 5678</a></li><li><a href="mailto:info@wildvadi.com">info@wildvadi.com</a></li></ul></div>
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul>
+          <li><a href="index.html#top">Home</a></li>
+          <li><a href="zones.html">Zones</a></li>
+          <li><a href="wildvadi.html">Wildvadi</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+          <li><a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer">Food
+              Menu</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="school-college-events.html">School Picnics</a></li>
+          <li><a href="family-events.html">Birthday Celebrations</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="school-college-events.html">College Outings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help Centre</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="https://www.wildvadi.com/faq" target="_blank" rel="noopener noreferrer">FAQs</a></li>
+          <li><a href="https://www.wildvadi.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms
+              and Conditions</a></li>
+          <li><a href="https://www.wildvadi.com/safety-policies" target="_blank" rel="noopener noreferrer">Safety
+              Policies</a></li>
+          <li><a href="https://www.wildvadi.com/dmrc" target="_blank" rel="noopener noreferrer">DMRC</a> / <a
+              href="https://www.wildvadi.com/taxi" target="_blank" rel="noopener noreferrer">Taxi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank"
+              rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank"
+              rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom"><p>© WildVadi Adventure Park · Gurugram, Haryana</p></div>
+    <div class="footer-bottom">
+      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana -
+        122002.</p>
+    </div>
   </footer>
+  <aside class="site-contact-dock" aria-label="Quick contact links">
+    <a class="site-contact-dock__link site-contact-dock__link--whatsapp" href="https://wa.me/919599595678?text=Hi%20WildVadi%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with WildVadi on WhatsApp">
+      <span class="site-contact-dock__label">WhatsApp</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z" /><path d="M9 8.5c.3 2 2.2 3.9 4.2 4.2l1.2-1.1 2 1c-.2 1.4-1.2 2.3-2.7 2.2-3.5-.3-6.1-3-6.4-6.4-.1-1.5.8-2.5 2.2-2.7l1 2L9 8.5Z" /></svg></span>
+    </a>
+    <a class="site-contact-dock__link site-contact-dock__link--email" href="mailto:info@wildvadi.com?subject=WildVadi%20Enquiry" aria-label="Email WildVadi">
+      <span class="site-contact-dock__label">Email</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17z" /><path d="m4 7 8 6 8-6" /></svg></span>
+    </a>
+  </aside>
   <script src="inner-pages.js"></script>
 </body>
 </html>

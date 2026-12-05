@@ -7,79 +7,167 @@
   <title>Adventure Zones | WildVadi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Bricolage+Grotesque:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="inner-pages.css" />
 </head>
 <body class="inner-page page-zones">
   <header class="site-header">
     <nav class="nav-container" aria-label="Primary navigation">
-      <a href="index.html" class="brand-logo" aria-label="WildVadi Home"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" /></a>
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" />
+        <span class="brand-wordmark" aria-hidden="true">WildVadi</span>
+      </a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="zones.html" aria-current="page">Zones</a></li>
-        <li><a href="wildvadi.html">Wildvadi</a></li>
+        <li><a href="zones.html" aria-current="page">Zones <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li><a href="#zone-list">Attractions <span class="nav-caret" aria-hidden="true">▾</span></a></li>
+        <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-trigger" aria-expanded="false">
+            Group Outings <span class="nav-caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="nav-dropdown-menu">
+            <li><a href="family-events.html" target="_blank" rel="noopener noreferrer">Family Events</a></li>
+            <li><a href="corporate-events.html" target="_blank" rel="noopener noreferrer">Corporate Events</a></li>
+            <li><a href="school-college-events.html" target="_blank" rel="noopener noreferrer">School &amp; College Events</a></li>
+          </ul>
+        </li>
         <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="group-booking.html">Group Booking</a></li>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="blogs.html">Blogs</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer" class="btn-book-nav"><span>Book Now</span><span aria-hidden="true">↗</span></a>
+      <a href="tickets-offers.html" class="btn-book-nav">
+        <span>Book Tickets</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </a>
     </nav>
   </header>
 
   <main>
-    <section class="inner-hero">
-      <div>
-        <p class="inner-eyebrow">Choose your kind of adventure</p>
-        <h1>Find your<br /><em>wild side.</em></h1>
-        <p class="inner-lede">From high ropes and fast rides to splash time, nature trails and friendly games, build a day that moves at your pace.</p>
+    <section class="inner-hero zones-banner" aria-label="Explore WildVadi zones">
+      <div class="zones-banner-copy">
+        <p class="inner-eyebrow">WildVadi · Gurugram</p>
+        <h1>A day beyond<br /><em>ordinary.</em></h1>
+        <p class="inner-lede">13 ways to make the day yours.</p>
         <div class="inner-actions">
-          <a class="inner-button" href="#zone-list">Explore the zones <span aria-hidden="true">↓</span></a>
-          <a class="inner-button inner-button--lime" href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer">Plan a visit <span aria-hidden="true">↗</span></a>
+          <a class="inner-button" href="#zone-list">Explore zones <span aria-hidden="true">↓</span></a>
+          <a class="inner-button inner-button--lime" href="tickets-offers.html">Book your day <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="inner-hero-art">
-        <figure class="inner-hero-photo"><img src="https://www.wildvadi.com/assets/images/opt/Ziplining.webp" alt="A guest gliding above the park on a zipline" /></figure>
-        <div class="inner-photo-stamp">13<br />ways to<br />go wild</div>
+      <div class="zones-banner-aside">
+        <span class="zones-banner-kicker">Find your pace</span>
+        <div class="zones-banner-count"><strong>13</strong><span>distinct ways<br />to play</span></div>
       </div>
     </section>
 
     <section class="inner-section inner-section--white" id="zone-list">
       <div class="inner-content">
         <div class="inner-section-head">
-          <div><p class="inner-eyebrow">The park, in many moods</p><h2>One visit.<br />A dozen ways to play.</h2></div>
-          <p>Pick a sky-high challenge, slow things down with a nature break, or get everyone together for a little friendly competition.</p>
+          <div><p class="inner-eyebrow">Explore WildVadi</p><h2>Find your kind of fun.</h2></div>
+          <p>13 experiences. Your kind of day.</p>
+        </div>
+        <div class="zone-filters" role="group" aria-label="Filter adventure zones">
+          <button type="button" class="zone-filter is-active" data-zone-filter="all" aria-pressed="true">All experiences <span>13</span></button>
+          <button type="button" class="zone-filter" data-zone-filter="thrills" aria-pressed="false">Thrills <span>4</span></button>
+          <button type="button" class="zone-filter" data-zone-filter="nature" aria-pressed="false">Nature <span>2</span></button>
+          <button type="button" class="zone-filter" data-zone-filter="sports" aria-pressed="false">Sports <span>2</span></button>
+          <button type="button" class="zone-filter" data-zone-filter="family" aria-pressed="false">Family <span>5</span></button>
         </div>
         <div class="zone-grid">
-          <a class="zone-card" href="https://www.wildvadi.com/zone/catch-the-sky" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/opt/sky-cycle.webp" alt="Sky cycling above the park" loading="lazy" /><div class="zone-card-copy"><span>Up in the air</span><h3>Catch the Sky</h3><p>Take on sky cycling, ziplining and other high-altitude adventures.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/jungle-safari" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/opt/final-mini-safari-2.webp" alt="A quiet moment among the park's nature spaces" loading="lazy" /><div class="zone-card-copy"><span>Meet the outdoors</span><h3>Jungle Safari</h3><p>Discover a gentler side of the park around the birds, fish and duck pond.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/fun-under-the-sun" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/fun-under-the-sun.jpeg" alt="Outdoor games at WildVadi" loading="lazy" /><div class="zone-card-copy"><span>Get moving</span><h3>Fun Under the Sun</h3><p>Bring your crew together for classic outdoor games and challenges.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/wicket-box" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/cricket.jpg" alt="Cricket at the Wicket Box" loading="lazy" /><div class="zone-card-copy"><span>Game on</span><h3>Wicket Box</h3><p>Step up to the pitch, pick a bat and see where your next shot lands.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/volleyball" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/volleyball.jpg" alt="Volleyball court at WildVadi" loading="lazy" /><div class="zone-card-copy"><span>Bring your team</span><h3>Volleyball</h3><p>Serve, rally and laugh your way through an open-air match.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/trailblazer" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/opt/tripp.webp" alt="ATV adventure on a rugged trail" loading="lazy" /><div class="zone-card-copy"><span>Take the rough road</span><h3>Trailblazer</h3><p>Get behind the wheel for an ATV ride across rugged terrain.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/do-or-dye" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp" alt="Paintball game in the Do or Dye zone" loading="lazy" /><div class="zone-card-copy"><span>Make a colourful plan</span><h3>Do or Dye</h3><p>Team up, find cover and bring a little colour to the competition.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/challenge-zone" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/6.png" alt="An activity in the Challenge Zone" loading="lazy" /><div class="zone-card-copy"><span>Test your balance</span><h3>Challenge Zone</h3><p>Put coordination and courage to work on action-packed obstacles.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/4.png" alt="Food and dining at WildVadi" loading="lazy" /><div class="zone-card-copy"><span>Take a tasty pause</span><h3>Culinary Safari</h3><p>Recharge between activities with a menu made for a full day out.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/bazaar-of-wonders" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/final-bazaar-of-wonders-2.jpg" alt="Colourful creative space at Bazaar of Wonders" loading="lazy" /><div class="zone-card-copy"><span>Make a little magic</span><h3>Bazaar of Wonders</h3><p>Wander into a playful world of creativity and unexpected discoveries.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/tiny-tots-kingdom" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/1.png" alt="Play area at Tiny Tots Kingdom" loading="lazy" /><div class="zone-card-copy"><span>Little explorers</span><h3>Tiny Tots Kingdom</h3><p>A colourful play space with room for little ones to climb, bounce and explore.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/mini-safari" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/mini-safari.jpeg" alt="Mini Safari ride" loading="lazy" /><div class="zone-card-copy"><span>Take the scenic route</span><h3>Mini Safari</h3><p>Hop aboard for a relaxed ride through a countryside-inspired setting.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
-          <a class="zone-card" href="https://www.wildvadi.com/zone/splash-zone" target="_blank" rel="noopener noreferrer"><img src="https://www.wildvadi.com/assets/images/final-splash-zone.jpg" alt="Guests enjoying the Splash Zone" loading="lazy" /><div class="zone-card-copy"><span>Make a splash</span><h3>Splash Zone</h3><p>Cool off with poolside fun and rain-dance energy.</p><span class="zone-visit">Explore this zone ↗</span></div></a>
+          <a class="zone-card" data-category="thrills" href="https://www.wildvadi.com/zone/catch-the-sky" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/opt/sky-cycle.webp" alt="Sky cycling above the park" loading="lazy" /><span class="zone-number">01</span></div><div class="zone-card-copy"><span>Thrills</span><h3>Catch the Sky</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="nature" href="https://www.wildvadi.com/zone/jungle-safari" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/opt/final-mini-safari-2.webp" alt="A quiet moment among the park's nature spaces" loading="lazy" /><span class="zone-number">02</span></div><div class="zone-card-copy"><span>Nature</span><h3>Jungle Safari</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="family" href="https://www.wildvadi.com/zone/fun-under-the-sun" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/fun-under-the-sun.jpeg" alt="Outdoor games at WildVadi" loading="lazy" /><span class="zone-number">03</span></div><div class="zone-card-copy"><span>Family</span><h3>Fun Under the Sun</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="sports" href="https://www.wildvadi.com/zone/wicket-box" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/cricket.jpg" alt="Cricket at the Wicket Box" loading="lazy" /><span class="zone-number">04</span></div><div class="zone-card-copy"><span>Sports</span><h3>Wicket Box</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="sports" href="https://www.wildvadi.com/zone/volleyball" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/volleyball.jpg" alt="Volleyball court at WildVadi" loading="lazy" /><span class="zone-number">05</span></div><div class="zone-card-copy"><span>Sports</span><h3>Volleyball</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="thrills" href="https://www.wildvadi.com/zone/trailblazer" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/opt/tripp.webp" alt="ATV adventure on a rugged trail" loading="lazy" /><span class="zone-number">06</span></div><div class="zone-card-copy"><span>Thrills</span><h3>Trailblazer</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="thrills" href="https://www.wildvadi.com/zone/do-or-dye" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/opt/paingtball.webp" alt="Paintball game in the Do or Dye zone" loading="lazy" /><span class="zone-number">07</span></div><div class="zone-card-copy"><span>Thrills</span><h3>Do or Dye</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="thrills" href="https://www.wildvadi.com/zone/challenge-zone" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/6.png" alt="An activity in the Challenge Zone" loading="lazy" /><span class="zone-number">08</span></div><div class="zone-card-copy"><span>Thrills</span><h3>Challenge Zone</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="family" href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/4.png" alt="Food and dining at WildVadi" loading="lazy" /><span class="zone-number">09</span></div><div class="zone-card-copy"><span>Family</span><h3>Culinary Safari</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="family" href="https://www.wildvadi.com/zone/bazaar-of-wonders" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/final-bazaar-of-wonders-2.jpg" alt="Colourful creative space at Bazaar of Wonders" loading="lazy" /><span class="zone-number">10</span></div><div class="zone-card-copy"><span>Family</span><h3>Bazaar of Wonders</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="family" href="https://www.wildvadi.com/zone/tiny-tots-kingdom" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/1.png" alt="Play area at Tiny Tots Kingdom" loading="lazy" /><span class="zone-number">11</span></div><div class="zone-card-copy"><span>Family</span><h3>Tiny Tots Kingdom</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="nature" href="https://www.wildvadi.com/zone/mini-safari" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/mini-safari.jpeg" alt="Mini Safari ride" loading="lazy" /><span class="zone-number">12</span></div><div class="zone-card-copy"><span>Nature</span><h3>Mini Safari</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
+          <a class="zone-card" data-category="family" href="https://www.wildvadi.com/zone/splash-zone" target="_blank" rel="noopener noreferrer"><div class="zone-card-media"><img src="https://www.wildvadi.com/assets/images/final-splash-zone.jpg" alt="Guests enjoying the Splash Zone" loading="lazy" /><span class="zone-number">13</span></div><div class="zone-card-copy"><span>Family</span><h3>Splash Zone</h3><span class="zone-visit">Discover <span aria-hidden="true">↗</span></span></div></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer inner-footer">
+    <footer class="site-footer">
     <div class="container footer-grid">
-      <div class="footer-brand"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" /><p>Fresh air, open space and adventures worth sharing.</p></div>
-      <div class="footer-col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="zones.html" aria-current="page">Zones</a></li><li><a href="wildvadi.html">Wildvadi</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
-      <div class="footer-col"><h4>Plan your visit</h4><ul><li><a href="group-booking.html">Group Booking</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
-      <div class="footer-col"><h4>Say hello</h4><ul><li><a href="tel:+919599595678">+91 959 959 5678</a></li><li><a href="mailto:info@wildvadi.com">info@wildvadi.com</a></li></ul></div>
+      <div class="footer-brand">
+        <img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" />
+        <p>We bring you a one-of-a-kind experience where adventure meets nature!</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>The Park</h4>
+        <ul>
+          <li><a href="index.html#top">Home</a></li>
+          <li><a href="zones.html">Zones</a></li>
+          <li><a href="wildvadi.html">Wildvadi</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="tickets-offers.html">Tickets &amp; Offers</a></li>
+          <li><a href="https://www.wildvadi.com/zone/culinary-safari" target="_blank" rel="noopener noreferrer">Food
+              Menu</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="school-college-events.html">School Picnics</a></li>
+          <li><a href="family-events.html">Birthday Celebrations</a></li>
+          <li><a href="corporate-events.html">Corporate Parties</a></li>
+          <li><a href="school-college-events.html">College Outings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Help Centre</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="https://www.wildvadi.com/faq" target="_blank" rel="noopener noreferrer">FAQs</a></li>
+          <li><a href="https://www.wildvadi.com/terms-and-conditions" target="_blank" rel="noopener noreferrer">Terms
+              and Conditions</a></li>
+          <li><a href="https://www.wildvadi.com/safety-policies" target="_blank" rel="noopener noreferrer">Safety
+              Policies</a></li>
+          <li><a href="https://www.wildvadi.com/dmrc" target="_blank" rel="noopener noreferrer">DMRC</a> / <a
+              href="https://www.wildvadi.com/taxi" target="_blank" rel="noopener noreferrer">Taxi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/wildvadithemepark/" target="_blank"
+              rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/wildvadithemepark/?hl=en" target="_blank"
+              rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.youtube.com/@wildvadithemepark" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom"><p>© WildVadi Adventure Park · Gurugram, Haryana</p></div>
+    <div class="footer-bottom">
+      <p>© Wildvadi. All Rights Reserved. &bull; Golf Course Ext. Road, Sector - 59, Bandhwari, Gurgaon, Haryana -
+        122002.</p>
+    </div>
   </footer>
+  <aside class="site-contact-dock" aria-label="Quick contact links">
+    <a class="site-contact-dock__link site-contact-dock__link--whatsapp" href="https://wa.me/919599595678?text=Hi%20WildVadi%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with WildVadi on WhatsApp">
+      <span class="site-contact-dock__label">WhatsApp</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z" /><path d="M9 8.5c.3 2 2.2 3.9 4.2 4.2l1.2-1.1 2 1c-.2 1.4-1.2 2.3-2.7 2.2-3.5-.3-6.1-3-6.4-6.4-.1-1.5.8-2.5 2.2-2.7l1 2L9 8.5Z" /></svg></span>
+    </a>
+    <a class="site-contact-dock__link site-contact-dock__link--email" href="mailto:info@wildvadi.com?subject=WildVadi%20Enquiry" aria-label="Email WildVadi">
+      <span class="site-contact-dock__label">Email</span>
+      <span class="site-contact-dock__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17z" /><path d="m4 7 8 6 8-6" /></svg></span>
+    </a>
+  </aside>
   <script src="inner-pages.js"></script>
 </body>
 </html>
