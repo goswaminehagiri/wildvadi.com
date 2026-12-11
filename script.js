@@ -132,27 +132,27 @@
   // 3. Polaroid Photo Gallery Slider
   const galleryItems = [
     {
-      src: 'https://www.wildvadi.com/assets/images/gallery/2.jpeg',
+      src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0080.jpg',
       caption: 'Family Moments at WildVadi'
     },
     {
-      src: 'https://www.wildvadi.com/assets/images/gallery/2.jpeg',
+      src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0080.jpg',
       caption: 'Unforgettable Family Adventures'
     },
     {
-      src: 'https://www.wildvadi.com/assets/images/gallery/3.jpeg',
+      src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0025.jpg',
       caption: 'Outdoor Challenges & Team Fun'
     },
     {
-      src: 'https://www.wildvadi.com/assets/images/gallery/4.jpeg',
+      src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260208-WA0043.jpg',
       caption: 'School Picnics & Outdoor Learning'
     },
     {
-      src: 'https://www.wildvadi.com/assets/images/gallery/5.jpeg',
+      src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260423-WA0088.jpg',
       caption: 'Corporate Outings & Bonding'
     },
     {
-      src: 'https://www.wildvadi.com/assets/images/gallery/6.jpeg',
+      src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg',
       caption: 'Splash Zone & Rain Dance Party'
     }
   ];
@@ -182,7 +182,6 @@
       platform: 'google',
       name: 'Dharmendra Kumar',
       date: '2 weeks ago',
-      avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjWc4zdEIhZUuUK0Ad1h4wh_1mDqFjaCmGvCFg-xzXXptDQdXHex3w=w90-h90-p-rp-mo-br100',
       headline: '',
       text: "Let the little ones run free in a jungle-themed play area filled with slides, sand pits, and painting activities. It's the ultimate playground for your young adventurers!"
     },
@@ -190,7 +189,6 @@
       platform: 'google',
       name: 'Kiran Dagar',
       date: '5 months ago',
-      avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjVsL6C-qCgUGDbdi38DY-bZPCq3-KRpM3QNVM0A2PCtLNf_VmyMOQ=w90-h90-p-rp-mo-br100',
       headline: '',
       text: 'Today I visit wildvaid theme park on Gurgaon sec59 ..My experience was so good , today is a fantastic day with lots of fun filled adventures 😜Me nd my hubby enjoyed very much … full paisa vasool 🤘🏻 nd one more thing ..food was ver delicious,🤤 i love it 😍 You go with you family friends and kids also everyone can have fun there I high recommend to go🤘🏻'
     },
@@ -198,7 +196,6 @@
       platform: 'google',
       name: 'Vikash Goswami',
       date: '4 months ago',
-      avatar: 'https://lh3.googleusercontent.com/a/ACg8ocKCRzYaRqa_1CBHpG6gzS0nacOOSJj1bF0qJbsXTX-mjRduJNP0=w90-h90-p-rp-mo-br100',
       headline: '',
       text: 'My experience was to much good , And I really thankful for the staff members who guide us very excellently. There are lots of activities I have ever seen , Like Zip lines , hanuman zip line , cycle , rolling , and my favourite one colour ball fight and many more ❤️. And the quality of food 😍 I really love it . I suggest the all of that must have to visit in this adventure park ( wildvadi park ) and share your experience.'
     },
@@ -206,7 +203,6 @@
       platform: 'google',
       name: 'Shruti Agarwal',
       date: '5 months ago',
-      avatar: 'https://lh3.googleusercontent.com/a/ACg8ocIjfZtlZx1OL0ZQdGxx9oq50FKDi0hx-vKgEbj3Td2HSJolZA=w90-h90-p-rp-mo-br100',
       headline: '',
       text: 'Wildvadi Theme Park, Gurugram, is a perfect adventure getaway! The zip-lining, rock climbing, and rope courses were thrilling and tested our endurance. The ATV rides and archery added an extra dose of excitement. Swimming pool and rain dance is amazing and has my heart. The park is well-maintained, with friendly staff and great food options. A must-visit for adventure lovers looking for a fun-filled day!'
     },
@@ -214,7 +210,6 @@
       platform: 'tripadvisor',
       name: 'Cruiser10888635552',
       date: 'Jul 2025',
-      avatar: 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f6/ea/b2/default-avatar-2020-69.jpg?w=300&h=-1&s=1',
       headline: 'This place is amazing for a school picnic in Delhi NCR.',
       text: "This place is amazing for a school picnic in Delhi NCR. As a teacher, I appreciated how clean, safe, and engaging the park was. The puppet shows, splash zone, and jungle safari were the kids' favorites!"
     },
@@ -222,7 +217,6 @@
       platform: 'tripadvisor',
       name: 'Journey39667174163',
       date: 'Jul 2025',
-      avatar: 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f6/e3/1f/default-avatar-2020-46.jpg?w=300&h=-1&s=1',
       headline: 'I love it ❤️',
       text: "A hidden gem for adventure lovers! If you're looking for an adventure park near Gurgaon or Delhi NCR, Wildvadi offers an unbeatable mix of fun, thrill, and nature. Don't miss the sky roller -it's a must-try!"
     },
@@ -230,7 +224,6 @@
       platform: 'tripadvisor',
       name: 'Sumit C',
       date: 'Jul 2025',
-      avatar: 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f6/f2/7a/default-avatar-2020-25.jpg?w=300&h=-1&s=1',
       headline: 'Nice',
       text: 'The best adventure park in Gurgaon where we can visit with family and enjoy the best place family for best enjoy and life and we can enjoy so many adventures park'
     }
@@ -264,9 +257,7 @@
       card.innerHTML = `
         <div class="reviewer-avatar-wrap">
           ${index === 0 ? '<div class="sun-burst-behind" aria-hidden="true"></div>' : ''}
-          <div class="reviewer-avatar" data-initial="${initial}">
-            <img src="${rev.avatar}" alt="${rev.name}" referrerpolicy="no-referrer" loading="lazy" />
-          </div>
+          <div class="reviewer-avatar" data-initial="${initial}" aria-hidden="true">${initial}</div>
         </div>
         <div class="cloud-card-body">
           <span class="quote-mark" aria-hidden="true">&ldquo;</span>
@@ -278,16 +269,6 @@
           <div class="review-platform-badge">${platformBadgeHtml}</div>
         </div>
       `;
-
-      // Graceful monogram fallback if an external avatar URL is blocked by browser privacy extensions
-      const img = card.querySelector('.reviewer-avatar img');
-      const avatarBox = card.querySelector('.reviewer-avatar');
-      if (img && avatarBox) {
-        img.addEventListener('error', () => {
-          img.remove();
-          avatarBox.textContent = initial;
-        });
-      }
 
       reviewsGrid.appendChild(card);
     });
@@ -336,11 +317,11 @@
 
   // 6. Big 3D Activity Gallery Slider + All Images Grid + Photo Lightbox
   const bigGalleryPhotos = [
-    { src: 'https://www.wildvadi.com/assets/images/gallery/2.jpeg', tag: 'Family Fun', title: 'Joyful Moments Together' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/Ziplining.webp', tag: 'Sky Adventures', title: 'Zoom Across the Sky' },
-    { src: 'https://www.wildvadi.com/assets/images/final-splash-zone.jpg', tag: 'Splash Zone', title: 'Poolside & Rain Dance Party' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/tripp.webp', tag: 'Trailblazer', title: 'Rugged ATV Thrill Ride' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/paingtball.webp', tag: 'Action & Play', title: 'Colorful Paintball Battle' }
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0080.jpg', tag: 'Family Fun', title: 'Joyful Moments Together' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg', tag: 'Sky Adventures', title: 'Zoom Across the Sky' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg', tag: 'Splash Zone', title: 'Poolside & Rain Dance Party' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261023-WA0056.jpg', tag: 'Trailblazer', title: 'Rugged ATV Thrill Ride' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0030.jpg', tag: 'Action & Play', title: 'Colorful Paintball Battle' }
   ];
 
   const stageMainImg = document.getElementById('stageMainImg');

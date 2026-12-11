@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Choose WildVadi tickets, select your visit date and estimate your day-out total." />
+  <title>Book Tickets | WildVadi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="inner-pages.css" />
+</head>
+<body class="inner-page page-tickets">
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="index.html" class="brand-logo" aria-label="WildVadi Home"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Theme Park Logo" /></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="zones.html">Zones</a></li>
+        <li><a href="tickets.html" aria-current="page">Tickets</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li class="nav-dropdown"><button type="button" class="nav-dropdown-trigger" aria-expanded="false">Packages <span class="nav-caret" aria-hidden="true">▾</span></button><ul class="nav-dropdown-menu"><li><a href="https://www.wildvadi.com/zone/catch-the-sky">Catch the Sky · Zipline &amp; Sky Roller</a></li><li><a href="https://www.wildvadi.com/zone/do-or-dye">Do or Dye · Paintball &amp; Archery</a></li><li><a href="https://www.wildvadi.com/zone/trailblazer">Trailblazer · ATV Adventure</a></li><li><a href="https://www.wildvadi.com/zone/jungle-safari">Jungle Safari &amp; Mini Safari</a></li><li><a href="https://www.wildvadi.com/zone/splash-zone">Splash Zone · Family Fun</a></li><li><a href="https://www.wildvadi.com/zone/wicket-box">Wicket Box &amp; Volleyball</a></li></ul></li>
+        <li class="nav-dropdown"><button type="button" class="nav-dropdown-trigger" aria-expanded="false">Events <span class="nav-caret" aria-hidden="true">▾</span></button><ul class="nav-dropdown-menu"><li><a href="family-events.html">Family Celebrations</a></li><li><a href="corporate-events.html">Corporate Events</a></li><li><a href="school-college-events.html">School &amp; College Events</a></li></ul></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="#ticket-cart" class="btn-book-nav"><span>Book Tickets</span><span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="tickets-hero" aria-label="Book WildVadi tickets">
+      <div class="tickets-hero-copy">
+        <p class="inner-eyebrow">Your WildVadi day starts here</p>
+        <h1>Choose.<br /><em>Book. Go wild.</em></h1>
+        <p>Select the right tickets, choose your date and build your day-out estimate in a few easy steps.</p>
+        <div class="inner-actions"><a class="inner-button inner-button--lime" href="#ticket-cart">Choose tickets <span aria-hidden="true">↓</span></a><a class="inner-button tickets-secondary-button" href="offers.html">See current offers <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <aside class="tickets-hero-stamp" aria-label="Pre-book offer"><span>Pre-book online</span><strong>50<sup>%</sup></strong><b>OFF</b></aside>
+      <div class="tickets-hero-hours"><span class="tickets-open-dot" aria-hidden="true"></span>Open daily <b>9 AM – 6 PM</b></div>
+    </section>
+
+    <section class="inner-section ticket-cart-section" id="ticket-cart">
+      <div class="inner-content">
+        <div class="inner-section-head ticket-cart-heading">
+          <div><p class="inner-eyebrow">Plan your visit</p><h2>Choose your tickets.</h2></div>
+          <p>Pick your guests and visit date. Your estimated total updates as you go.</p>
+        </div>
+        <div class="ticket-facts-bar">
+          <div><span class="ticket-fact-icon" aria-hidden="true">◷</span><span>Park hours</span><strong>Mon–Sun · 9 AM–6 PM</strong></div>
+          <div><span class="ticket-fact-icon ticket-fact-icon--offer" aria-hidden="true">%</span><span>Pre-book online</span><strong>Save 50% on tickets</strong></div>
+          <div><span class="ticket-fact-icon ticket-fact-icon--people" aria-hidden="true">+</span><span>Ticket rates</span><strong>Per person · INR</strong></div>
+        </div>
+        <div class="ticket-cart-layout">
+          <div class="ticket-options" aria-label="Choose ticket quantities">
+            <div class="ticket-options-heading"><span>Ticket type</span><span>Price</span><span>Guests</span></div>
+            <article class="ticket-option" data-ticket-key="child" data-ticket-price="799"><div class="ticket-option-name"><span class="ticket-type-mark ticket-type-mark--child">K</span><div><h3>Kids</h3><p>Below 4 feet</p></div></div><div class="ticket-option-price"><strong>₹799</strong><span>per person</span></div><div class="ticket-quantity"><button type="button" data-quantity-step="-1" aria-label="Remove one kids ticket">−</button><input type="number" min="0" max="99" value="0" inputmode="numeric" data-ticket-quantity aria-label="Number of kids tickets" /><button type="button" data-quantity-step="1" aria-label="Add one kids ticket">+</button></div></article>
+            <article class="ticket-option" data-ticket-key="adult" data-ticket-price="1399"><div class="ticket-option-name"><span class="ticket-type-mark ticket-type-mark--adult">A</span><div><h3>Adults</h3><p>Standard entry</p></div></div><div class="ticket-option-price"><strong>₹1,399</strong><span>per person</span></div><div class="ticket-quantity"><button type="button" data-quantity-step="-1" aria-label="Remove one adult ticket">−</button><input type="number" min="0" max="99" value="0" inputmode="numeric" data-ticket-quantity aria-label="Number of adult tickets" /><button type="button" data-quantity-step="1" aria-label="Add one adult ticket">+</button></div></article>
+            <article class="ticket-option" data-ticket-key="senior" data-ticket-price="1199"><div class="ticket-option-name"><span class="ticket-type-mark ticket-type-mark--senior">S</span><div><h3>Senior citizens</h3><p>Above 60 years</p></div></div><div class="ticket-option-price"><strong>₹1,199</strong><span>per person</span></div><div class="ticket-quantity"><button type="button" data-quantity-step="-1" aria-label="Remove one senior ticket">−</button><input type="number" min="0" max="99" value="0" inputmode="numeric" data-ticket-quantity aria-label="Number of senior tickets" /><button type="button" data-quantity-step="1" aria-label="Add one senior ticket">+</button></div></article>
+            <p class="ticket-rate-note">Published ticket rates. Final availability and offer eligibility are confirmed at checkout.</p>
+          </div>
+          <aside class="ticket-cart-summary" aria-label="Your ticket cart">
+            <div class="ticket-cart-summary-top"><div><span>Your day out</span><h3>Booking summary</h3></div><span class="ticket-cart-bag" aria-hidden="true">✓</span></div>
+            <label for="visitDate">Visit date</label><input id="visitDate" type="date" required />
+            <div class="ticket-cart-hours"><span>Park hours</span><strong>9:00 AM – 6:00 PM</strong></div>
+            <div class="ticket-cart-lines"><div data-cart-line="child" hidden><span>Kids <b data-line-quantity></b></span><strong data-line-total></strong></div><div data-cart-line="adult" hidden><span>Adults <b data-line-quantity></b></span><strong data-line-total></strong></div><div data-cart-line="senior" hidden><span>Seniors <b data-line-quantity></b></span><strong data-line-total></strong></div></div>
+            <div class="ticket-cart-total-row"><span>Guests</span><strong id="cartGuestCount">0</strong></div>
+            <div class="ticket-cart-total-row ticket-cart-subtotal"><span>Ticket subtotal</span><strong id="cartSubtotal">₹0</strong></div>
+            <div class="ticket-cart-discount"><span>Pre-book offer estimate · 50%</span><strong id="cartDiscount">−₹0</strong></div>
+            <div class="ticket-cart-total-row ticket-cart-total"><span>Estimated total</span><strong id="cartTotal">₹0</strong></div>
+            <a class="inner-button ticket-checkout-button" id="ticketCheckout" href="https://www.wildvadi.com/tickets-offers" target="_blank" rel="noopener noreferrer">Continue to checkout <span aria-hidden="true">↗</span></a>
+            <p class="ticket-cart-status" id="ticketCartStatus" role="status" aria-live="polite">Estimate includes the advertised pre-book offer. Confirm selections and final price on the official booking site.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><img src="https://www.wildvadi.com/assets/images/opt/main-logo.webp" alt="WildVadi Logo" class="footer-logo" /><p>Adventure meets nature at WildVadi.</p></div><div class="footer-col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="zones.html">Zones</a></li><li><a href="tickets.html">Tickets</a></li><li><a href="offers.html">Offers</a></li></ul></div><div class="footer-col"><h4>Group Outings</h4><ul><li><a href="family-events.html">Family Events</a></li><li><a href="corporate-events.html">Corporate Events</a></li><li><a href="school-college-events.html">School &amp; College Events</a></li></ul></div><div class="footer-col"><h4>Help Centre</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="https://www.wildvadi.com/faq" target="_blank" rel="noopener noreferrer">FAQs</a></li></ul></div></div><div class="footer-bottom"><p>© Wildvadi. All Rights Reserved. Golf Course Ext. Road, Sector 59, Gurugram.</p></div></footer>
+  <script src="inner-pages.js"></script><script src="ticket-cart.js"></script>
+</body>
+</html>

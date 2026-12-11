@@ -65,46 +65,106 @@
     });
   }
 
-  // 2. Hero Ambient Sun Motes, Drifting Leaves & Subtle Parallax
-  const particlesHost = document.getElementById('heroParticles');
-  const heroBanner = document.getElementById('heroBanner');
-  const heroParallaxImg = document.getElementById('heroParallaxImg');
+  // 2. Cinematic Hero Slider with Vertical Nav, Next-3 Thumbnails & Animated Progress
+  const heroSlides = Array.from(document.querySelectorAll('#heroSlides .hero-slide'));
+  const vertDots = Array.from(document.querySelectorAll('#heroVertDots .hero-vdot'));
+  const slideCurrentEl = document.getElementById('heroSlideCurrent');
+  const prevBtn = document.getElementById('heroPrevBtn');
+  const nextBtn = document.getElementById('heroNextBtn');
+  const thumbsRow = document.getElementById('heroThumbsRow');
+  const progressFill = document.getElementById('heroProgressFill');
+  const ringProgress = document.getElementById('heroRingProgress');
+  const exploreBtn = document.getElementById('heroExploreBtn');
 
-  if (particlesHost && !prefersReducedMotion) {
-    for (let i = 0; i < 14; i += 1) {
-      const mote = document.createElement('span');
-      mote.className = 'sun-mote';
-      const size = 6 + Math.random() * 12;
-      mote.style.width = `${size}px`;
-      mote.style.height = `${size}px`;
-      mote.style.left = `${8 + Math.random() * 86}%`;
-      mote.style.top = `${22 + Math.random() * 68}%`;
-      mote.style.setProperty('--dur', `${7 + Math.random() * 6}s`);
-      mote.style.setProperty('--del', `${Math.random() * 5}s`);
-      particlesHost.appendChild(mote);
+  if (heroSlides.length > 0) {
+    const SLIDE_DURATION = 6500;
+    const RING_CIRCUMFERENCE = 352;
+    let activeIdx = 0;
+    let slideStart = performance.now();
+    let rafId = null;
+
+    const renderNextThreeThumbs = (currentIdx) => {
+      if (!thumbsRow) return;
+      const cards = [];
+      for (let offset = 1; offset <= 3; offset += 1) {
+        const idx = (currentIdx + offset) % heroSlides.length;
+        const slide = heroSlides[idx];
+        const title = slide.getAttribute('data-title') || `Slide ${idx + 1}`;
+        const thumb = slide.getAttribute('data-thumb') || 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg';
+        const num = String(idx + 1).padStart(2, '0');
+        cards.push(`
+          <button type="button" class="hero-thumb-card" data-goto="${idx}" aria-label="Go to slide ${num}: ${title}">
+            <img src="${thumb}" alt="${title}" />
+            <div class="hero-thumb-meta">
+              <small>${num} / NEXT</small>
+              <strong>${title}</strong>
+            </div>
+          </button>
+        `);
+      }
+      thumbsRow.innerHTML = cards.join('');
+      thumbsRow.querySelectorAll('.hero-thumb-card').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = Number(btn.getAttribute('data-goto'));
+          goToSlide(target);
+        });
+      });
+    };
+
+    const goToSlide = (nextIdx) => {
+      activeIdx = ((nextIdx % heroSlides.length) + heroSlides.length) % heroSlides.length;
+      heroSlides.forEach((slide, i) => {
+        slide.classList.toggle('is-active', i === activeIdx);
+      });
+      vertDots.forEach((dot, i) => {
+        const isCurrent = i === activeIdx;
+        dot.classList.toggle('is-active', isCurrent);
+        dot.setAttribute('aria-selected', String(isCurrent));
+      });
+      if (slideCurrentEl) {
+        slideCurrentEl.textContent = String(activeIdx + 1).padStart(2, '0');
+      }
+      if (exploreBtn) {
+        const href = heroSlides[activeIdx].getAttribute('data-href') || '#attractions';
+        exploreBtn.setAttribute('href', href);
+      }
+      renderNextThreeThumbs(activeIdx);
+      slideStart = performance.now();
+    };
+
+    const tickProgress = (now) => {
+      const elapsed = now - slideStart;
+      const ratio = prefersReducedMotion ? 0 : Math.min(elapsed / SLIDE_DURATION, 1);
+
+      if (progressFill) {
+        progressFill.style.width = `${ratio * 100}%`;
+      }
+      if (ringProgress) {
+        ringProgress.style.strokeDashoffset = String(RING_CIRCUMFERENCE * (1 - ratio));
+      }
+
+      if (!prefersReducedMotion && elapsed >= SLIDE_DURATION) {
+        goToSlide(activeIdx + 1);
+      }
+      rafId = requestAnimationFrame(tickProgress);
+    };
+
+    vertDots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        goToSlide(Number(dot.getAttribute('data-goto')));
+      });
+    });
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', () => goToSlide(activeIdx - 1));
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => goToSlide(activeIdx + 1));
     }
 
-    for (let i = 0; i < 6; i += 1) {
-      const leaf = document.createElement('span');
-      leaf.className = 'drifting-leaf';
-      leaf.style.left = `${10 + Math.random() * 75}%`;
-      leaf.style.top = `${5 + Math.random() * 35}%`;
-      leaf.style.setProperty('--dur', `${10 + Math.random() * 6}s`);
-      leaf.style.setProperty('--del', `${Math.random() * 6}s`);
-      particlesHost.appendChild(leaf);
-    }
-  }
-
-  if (heroBanner && heroParallaxImg && !prefersReducedMotion) {
-    heroBanner.addEventListener('mousemove', (e) => {
-      const rect = heroBanner.getBoundingClientRect();
-      const nx = (e.clientX - rect.left) / rect.width - 0.5;
-      const ny = (e.clientY - rect.top) / rect.height - 0.5;
-      heroParallaxImg.style.transform = `scale(1.05) translate(${nx * -14}px, ${ny * -10}px)`;
-    });
-    heroBanner.addEventListener('mouseleave', () => {
-      heroParallaxImg.style.transform = 'scale(1.04)';
-    });
+    goToSlide(0);
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(tickProgress);
   }
 
   // 3. Scroll Reveal Observer
@@ -158,18 +218,26 @@
   const dayStories = [
     {
       badge: '01 • WELCOME GATE',
+      img: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260208-WA0042.jpg',
+      alt: 'Morning arrival at WildVadi Gurugram',
       text: 'Check in, grab your adventure wristband, and stroll into 15+ acres of sunlit greenery in Gurugram.'
     },
     {
       badge: '02 • SKY & ACTION ZONES',
+      img: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg',
+      alt: 'Flying Fox zipline and sky adventures at WildVadi',
       text: 'Soar on the Flying Fox zipline, race ATVs on rugged trails, and challenge your crew at Paintball.'
     },
     {
       badge: '03 • CULINARY SAFARI',
+      img: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260615-WA0045.jpg',
+      alt: 'Fresh Maharaja Thali and meals at Culinary Safari',
       text: 'Recharge with fresh park meals, cool off in the Splash Zone, and dance under the open-air Rain Dance.'
     },
     {
       badge: '04 • GOLDEN HOUR MEMORIES',
+      img: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261121-WA0028.jpg',
+      alt: 'Golden hour sunset over WildVadi forest',
       text: 'Capture sunset Polaroid moments by the wooden towers and head home with unforgettable stories.'
     }
   ];
@@ -179,6 +247,7 @@
   const daySpotCard = document.getElementById('daySpotlightCard');
   const daySpotBadge = document.getElementById('daySpotBadge');
   const daySpotText = document.getElementById('daySpotText');
+  const dayStageImg = document.getElementById('dayStageImg');
 
   if (journeySteps.length > 0) {
     let activeStep = 0;
@@ -202,6 +271,10 @@
         window.setTimeout(() => {
           daySpotBadge.textContent = dayStories[activeStep].badge;
           daySpotText.textContent = dayStories[activeStep].text;
+          if (dayStageImg && dayStories[activeStep].img) {
+            dayStageImg.src = dayStories[activeStep].img;
+            dayStageImg.alt = dayStories[activeStep].alt || '';
+          }
           daySpotCard.classList.remove('is-switching');
         }, 160);
       }
@@ -234,22 +307,22 @@
 
   // 7. Polaroid & Big Bento Gallery Lightbox + Scroll-Down Cascade & Parallax
   const allGalleryPhotos = [
-    { src: 'assets/hero-zipline.jpg', caption: 'Sky & Thrills — Flying Fox Zipline' },
-    { src: 'assets/adv-action-play.jpg', caption: 'Splash & Play — Action & Play Zone' },
-    { src: 'https://www.wildvadi.com/assets/images/final-splash-zone.jpg', caption: 'Splash & Play — Splash Zone Pool' },
-    { src: 'assets/cta-sunset-forest.jpg', caption: 'Groups & Nature — Golden Hour Canopy' },
-    { src: 'assets/family-meadow.jpg', caption: 'Groups & Nature — Family Meadow Picnic' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/Ziplining.webp', caption: 'Sky & Thrills — High Ropes Course' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/tripp.webp', caption: 'Sky & Thrills — ATV Trailblazer' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/paingtball.webp', caption: 'Sky & Thrills — Paintball Arena' },
-    { src: 'assets/kids-painted-hands.jpg', caption: 'Splash & Play — Creative Kids Carnival' },
-    { src: 'https://www.wildvadi.com/assets/images/school-outings.webp', caption: 'Groups & Nature — School Trips' },
-    { src: 'https://www.wildvadi.com/assets/images/corporate-outings.webp', caption: 'Groups & Nature — Corporate Team Day' },
-    { src: 'https://www.wildvadi.com/assets/images/family-function.webp', caption: 'Groups & Nature — Birthday Bashes' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/6.jpeg', caption: 'Splash & Play — Rain Dance Party' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/3.jpeg', caption: 'Groups & Nature — Friends & Games' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/1.jpeg', caption: 'Sky & Thrills — Park Highlights' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/5.jpeg', caption: 'Groups & Nature — Group Adventures' }
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg', caption: 'Sky & Thrills — High Ropes Challenge' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261023-WA0089.jpg', caption: 'Splash & Play — Inflatable Water Fun' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg', caption: 'Splash & Play — Splash Zone Pool' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261121-WA0028.jpg', caption: 'Groups & Nature — A Place to Pause' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260208-WA0042.jpg', caption: 'Groups & Nature — Park Entrance' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg', caption: 'Sky & Thrills — High Ropes Course' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261023-WA0056.jpg', caption: 'Family Fun — Mini Safari Ride' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0030.jpg', caption: 'Sky & Thrills — Paintball Arena' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0025.jpg', caption: 'Indoor Play — Young Explorers' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261023-WA0091.jpg', caption: 'Groups & Nature — School Trips' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0031.jpg', caption: 'Groups & Nature — Corporate Team Day' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0079.jpg', caption: 'Groups & Nature — Birthday Bashes' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg', caption: 'Splash & Play — Splash Zone Pool' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0025.jpg', caption: 'Groups & Nature — Friends & Games' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg', caption: 'Sky & Thrills — Park Highlights' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261024-WA0088.jpg', caption: 'Groups & Nature — Shared Moments' }
   ];
 
   const polaroidMap = [14, 5, 2, 6, 7];
@@ -387,7 +460,6 @@
       platform: 'google',
       name: 'Shruti Agarwal',
       date: '5 months ago',
-      avatar: 'https://lh3.googleusercontent.com/a/ACg8ocIjfZtlZx1OL0ZQdGxx9oq50FKDi0hx-vKgEbj3Td2HSJolZA=w90-h90-p-rp-mo-br100',
       headline: '',
       text: 'Wildvadi Theme Park, Gurugram, is a perfect adventure getaway! The zip-lining, rock climbing, and rope courses were thrilling and tested our endurance. The ATV rides and archery added an extra dose of excitement. Swimming pool and rain dance is amazing and has my heart. The park is well-maintained, with friendly staff and great food options. A must-visit for adventure lovers looking for a fun-filled day!'
     },
@@ -395,7 +467,6 @@
       platform: 'tripadvisor',
       name: 'Cruiser10888635552',
       date: 'Jul 2025',
-      avatar: 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f6/ea/b2/default-avatar-2020-69.jpg?w=300&h=-1&s=1',
       headline: 'This place is amazing for a school picnic in Delhi NCR.',
       text: "This place is amazing for a school picnic in Delhi NCR. As a teacher, I appreciated how clean, safe, and engaging the park was. The puppet shows, splash zone, and jungle safari were the kids' favorites!"
     },
@@ -403,7 +474,6 @@
       platform: 'google',
       name: 'Kiran Dagar',
       date: '5 months ago',
-      avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjVsL6C-qCgUGDbdi38DY-bZPCq3-KRpM3QNVM0A2PCtLNf_VmyMOQ=w90-h90-p-rp-mo-br100',
       headline: '',
       text: 'Today I visit wildvaid theme park on Gurgaon sec59 ..My experience was so good , today is a fantastic day with lots of fun filled adventures 😜Me nd my hubby enjoyed very much … full paisa vasool 🤘🏻 nd one more thing ..food was ver delicious,🤤 i love it 😍 You go with you family friends and kids also everyone can have fun there I high recommend to go🤘🏻'
     },
@@ -411,7 +481,6 @@
       platform: 'tripadvisor',
       name: 'Journey39667174163',
       date: 'Jul 2025',
-      avatar: 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f6/e3/1f/default-avatar-2020-46.jpg?w=300&h=-1&s=1',
       headline: 'I love it ❤️',
       text: "A hidden gem for adventure lovers! If you're looking for an adventure park near Gurgaon or Delhi NCR, Wildvadi offers an unbeatable mix of fun, thrill, and nature. Don't miss the sky roller -it's a must-try!"
     },
@@ -419,7 +488,6 @@
       platform: 'google',
       name: 'Vikash Goswami',
       date: '4 months ago',
-      avatar: 'https://lh3.googleusercontent.com/a/ACg8ocKCRzYaRqa_1CBHpG6gzS0nacOOSJj1bF0qJbsXTX-mjRduJNP0=w90-h90-p-rp-mo-br100',
       headline: '',
       text: 'My experience was to much good , And I really thankful for the staff members who guide us very excellently. There are lots of activities I have ever seen , Like Zip lines , hanuman zip line , cycle , rolling , and my favourite one colour ball fight and many more ❤️. And the quality of food 😍 I really love it . I suggest the all of that must have to visit in this adventure park ( wildvadi park ) and share your experience.'
     },
@@ -427,7 +495,6 @@
       platform: 'google',
       name: 'Dharmendra Kumar',
       date: '2 weeks ago',
-      avatar: 'https://lh3.googleusercontent.com/a-/ALV-UjWc4zdEIhZUuUK0Ad1h4wh_1mDqFjaCmGvCFg-xzXXptDQdXHex3w=w90-h90-p-rp-mo-br100',
       headline: '',
       text: "Let the little ones run free in a jungle-themed play area filled with slides, sand pits, and painting activities. It's the ultimate playground for your young adventurers!"
     },
@@ -435,7 +502,6 @@
       platform: 'tripadvisor',
       name: 'Sumit C',
       date: 'Jul 2025',
-      avatar: 'https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/f6/f2/7a/default-avatar-2020-25.jpg?w=300&h=-1&s=1',
       headline: 'Nice',
       text: 'The best adventure park in Gurgaon where we can visit with family and enjoy the best place family for best enjoy and life and we can enjoy so many adventures park'
     }
@@ -520,13 +586,7 @@
 
       if (reviewAvatar) {
         const initial = item.name.trim().charAt(0).toUpperCase();
-        reviewAvatar.innerHTML = `<img src="${item.avatar}" alt="${item.name}" referrerpolicy="no-referrer" />`;
-        const img = reviewAvatar.querySelector('img');
-        if (img) {
-          img.addEventListener('error', () => {
-            reviewAvatar.textContent = initial;
-          });
-        }
+        reviewAvatar.textContent = initial;
       }
 
       if (reviewVerifiedLogo) {
@@ -712,10 +772,11 @@
     restartAdvTimer();
   }
 
-  // 11. Culinary Safari Meal-Time Highlight Switcher
+  // 11. Culinary Safari Meal-Time Highlight & Menu Board Filter
   const mealTabs = document.querySelectorAll('.meal-tab[data-meal]');
   const foodCards = document.querySelectorAll('.food-card[data-meal]');
-  if (mealTabs.length > 0 && foodCards.length > 0) {
+  const foodMenuItems = document.querySelectorAll('.food-menu-item[data-meal]');
+  if (mealTabs.length > 0 && (foodCards.length > 0 || foodMenuItems.length > 0)) {
     mealTabs.forEach((tab) => {
       tab.addEventListener('click', () => {
         const meal = tab.dataset.meal || 'all';
@@ -729,7 +790,67 @@
           card.classList.toggle('is-dimmed', !match);
           card.classList.toggle('is-highlighted', meal !== 'all' && match);
         });
+        foodMenuItems.forEach((item) => {
+          const match = meal === 'all' || item.dataset.meal === meal;
+          item.classList.toggle('is-hidden', !match);
+        });
       });
     });
   }
+})();
+
+
+/* ================= FAQ TOPIC FILTER & ACCORDION ================= */
+(() => {
+  const topicBtns = document.querySelectorAll('#faqTopicPills .faq-topic-btn');
+  const faqItems = document.querySelectorAll('#faqProList .faq-pro-item');
+  if (!topicBtns.length || !faqItems.length) return;
+
+  topicBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const topic = btn.dataset.topic || 'all';
+      topicBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+
+      let openedFirst = false;
+      faqItems.forEach((item) => {
+        const match = topic === 'all' || item.dataset.topic === topic;
+        item.classList.toggle('is-hidden', !match);
+        if (match && !openedFirst) {
+          item.open = true;
+          openedFirst = true;
+        } else if (!match) {
+          item.open = false;
+        }
+      });
+    });
+  });
+
+  faqItems.forEach((item) => {
+    item.addEventListener('toggle', () => {
+      if (!item.open) return;
+      faqItems.forEach((other) => {
+        if (other !== item) other.open = false;
+      });
+    });
+  });
+})();
+
+
+/* ================= EXPANDING ADVENTURE ZONE BLADES ================= */
+(() => {
+  const blades = Array.from(document.querySelectorAll('#advBladesStage .adv-blade'));
+  if (!blades.length) return;
+
+  const activateBlade = (target) => {
+    blades.forEach((b) => b.classList.toggle('is-active', b === target));
+  };
+
+  blades.forEach((blade) => {
+    blade.addEventListener('mouseenter', () => activateBlade(blade));
+    blade.addEventListener('click', () => activateBlade(blade));
+  });
 })();

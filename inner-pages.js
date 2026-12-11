@@ -16,13 +16,26 @@
     });
   }
 
-  document.querySelectorAll('.page-zones .nav-dropdown, .page-tickets .nav-dropdown, .page-gallery .nav-dropdown, .page-reviews .nav-dropdown').forEach((dropdown) => {
+  const dropdowns = Array.from(document.querySelectorAll('.nav-links .nav-dropdown'));
+  const closeAllDropdowns = (except = null) => {
+    dropdowns.forEach((d) => {
+      if (d === except) return;
+      d.classList.remove('is-open');
+      const t = d.querySelector('.nav-dropdown-trigger');
+      if (t) t.setAttribute('aria-expanded', 'false');
+    });
+  };
+
+  dropdowns.forEach((dropdown) => {
     const trigger = dropdown.querySelector('.nav-dropdown-trigger');
     if (!trigger) return;
 
-    trigger.addEventListener('click', () => {
-      const isOpen = dropdown.classList.toggle('is-open');
-      trigger.setAttribute('aria-expanded', String(isOpen));
+    trigger.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const willOpen = !dropdown.classList.contains('is-open');
+      closeAllDropdowns(dropdown);
+      dropdown.classList.toggle('is-open', willOpen);
+      trigger.setAttribute('aria-expanded', String(willOpen));
     });
 
     dropdown.addEventListener('keydown', (event) => {
@@ -33,7 +46,18 @@
     });
   });
 
-  document.querySelectorAll('.page-zones .site-header, .page-tickets .site-header, .page-gallery .site-header').forEach((header) => {
+  if (dropdowns.length > 0) {
+    document.addEventListener('click', (event) => {
+      dropdowns.forEach((dropdown) => {
+        if (dropdown.contains(event.target)) return;
+        dropdown.classList.remove('is-open');
+        const t = dropdown.querySelector('.nav-dropdown-trigger');
+        if (t) t.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  document.querySelectorAll('.page-zones .site-header, .page-tickets .site-header, .page-offers .site-header, .page-gallery .site-header').forEach((header) => {
     const updateHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 36);
     updateHeader();
     window.addEventListener('scroll', updateHeader, { passive: true });
@@ -73,6 +97,107 @@
       contactEnquiryStatus.textContent = 'Your email app should open with the enquiry details. Review and send the message to complete your enquiry.';
       window.location.href = `mailto:info@wildvadi.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
+  }
+
+  const offerFilters = document.querySelectorAll('[data-offer-filter]');
+  const offerCards = document.querySelectorAll('[data-offer-category]');
+  let updateOfferCarousel = () => {};
+
+  if (offerFilters.length && offerCards.length) {
+    offerFilters.forEach((filter) => {
+      filter.addEventListener('click', () => {
+        const category = filter.dataset.offerFilter;
+
+        offerFilters.forEach((item) => {
+          item.classList.remove('is-active');
+          item.setAttribute('aria-selected', 'false');
+        });
+        filter.classList.add('is-active');
+        filter.setAttribute('aria-selected', 'true');
+
+        offerCards.forEach((card) => {
+          const shouldShow = category === 'all' || card.dataset.offerCategory === category;
+          card.classList.toggle('is-hidden', !shouldShow);
+        });
+        updateOfferCarousel(true);
+      });
+    });
+  }
+
+  const offerCarousel = document.querySelector('[data-offer-carousel]');
+  if (offerCarousel) {
+    const viewport = offerCarousel.querySelector('[data-offer-viewport]');
+    const track = offerCarousel.querySelector('[data-offer-track]');
+    const previous = offerCarousel.querySelector('[data-offer-prev]');
+    const next = offerCarousel.querySelector('[data-offer-next]');
+    const count = offerCarousel.querySelector('[data-offer-count]');
+    const progress = offerCarousel.querySelector('[data-offer-progress]');
+    const cards = Array.from(offerCards);
+
+    if (viewport && track && previous && next && count && progress) {
+      let activeIndex = 0;
+      let touchStartX = 0;
+      const getVisibleCards = () => cards.filter((card) => !card.classList.contains('is-hidden'));
+      const getGap = () => parseFloat(window.getComputedStyle(track).gap) || 0;
+      const getStep = () => {
+        const firstCard = getVisibleCards()[0];
+        return firstCard ? firstCard.getBoundingClientRect().width + getGap() : 0;
+      };
+      const getVisibleCount = () => {
+        const step = getStep();
+        return step ? Math.max(1, Math.floor((viewport.clientWidth + getGap()) / step)) : 1;
+      };
+
+      updateOfferCarousel = (reset = false) => {
+        const visibleCards = getVisibleCards();
+        const visibleCount = getVisibleCount();
+        const maxIndex = Math.max(0, visibleCards.length - visibleCount);
+        if (reset) activeIndex = 0;
+        activeIndex = Math.max(0, Math.min(activeIndex, maxIndex));
+
+        track.style.transform = `translate3d(${-activeIndex * getStep()}px, 0, 0)`;
+        previous.disabled = activeIndex === 0;
+        next.disabled = activeIndex === maxIndex;
+        count.textContent = visibleCards.length
+          ? `${activeIndex + 1}–${Math.min(activeIndex + visibleCount, visibleCards.length)} / ${visibleCards.length}`
+          : '0 / 0';
+        progress.style.transform = `scaleX(${maxIndex ? activeIndex / maxIndex : 1})`;
+      };
+
+      previous.addEventListener('click', () => {
+        activeIndex -= 1;
+        updateOfferCarousel();
+      });
+
+      next.addEventListener('click', () => {
+        activeIndex += 1;
+        updateOfferCarousel();
+      });
+
+      viewport.addEventListener('touchstart', (event) => {
+        touchStartX = event.changedTouches[0].clientX;
+      }, { passive: true });
+
+      viewport.addEventListener('touchend', (event) => {
+        const swipeDistance = event.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(swipeDistance) < 45) return;
+        activeIndex += swipeDistance < 0 ? 1 : -1;
+        updateOfferCarousel();
+      }, { passive: true });
+
+      viewport.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          previous.click();
+        } else if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          next.click();
+        }
+      });
+
+      window.addEventListener('resize', () => updateOfferCarousel());
+      updateOfferCarousel();
+    }
   }
 
   const zoneFilters = document.querySelectorAll('[data-zone-filter]');

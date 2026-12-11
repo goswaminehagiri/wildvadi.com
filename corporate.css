@@ -2,11 +2,273 @@
    WILDVADI CORPORATE EVENTS PAGE
    ========================================================= */
 
-/* Keep floating header crisp & readable over dark corporate hero */
+/* Keep the corporate header integrated with the hero image. */
 body.corporate-page .site-header {
-  background: rgba(251, 247, 236, 0.95);
+  background: linear-gradient(180deg, rgba(10, 22, 14, 0.48), rgba(10, 22, 14, 0));
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+body.corporate-page .site-header.is-scrolled {
+  background: rgba(17, 54, 28, 0.94);
+  box-shadow: 0 8px 28px rgba(11, 36, 18, 0.22);
   backdrop-filter: blur(14px);
-  box-shadow: 0 8px 28px rgba(11, 36, 18, 0.16);
+}
+
+body.corporate-page .site-header.is-scrolled .nav-links a {
+  color: #ffffff;
+  text-shadow: none;
+}
+
+body.corporate-page .site-header.is-scrolled .brand-wordmark {
+  color: #ffffff;
+  text-shadow: none;
+}
+
+body.corporate-page .site-header .nav-toggle span {
+  background: #ffffff;
+}
+
+body.corporate-page .nav-container {
+  width: min(1320px, calc(100% - 32px));
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+body.corporate-page .brand-logo {
+  flex: 0 0 auto;
+}
+
+body.corporate-page .nav-links {
+  display: flex;
+  position: static;
+  flex: 1 1 auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 1.5vw, 22px);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+body.corporate-page .nav-links a {
+  color: rgba(255, 255, 255, 0.96);
+  white-space: nowrap;
+  font-size: clamp(0.78rem, 1vw, 0.92rem);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+body.corporate-page .nav-toggle {
+  display: none;
+}
+
+body.corporate-page .btn-book-nav {
+  flex: 0 0 auto;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.corp-group-showcase {
+  padding: 78px 0 62px;
+  background: #fbf7ec;
+}
+
+.corp-group-heading {
+  max-width: 760px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.corp-group-heading h2 {
+  margin: 8px 0 10px;
+  color: var(--wv-forest);
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  line-height: 1.05;
+}
+
+.corp-group-heading h2 em {
+  color: #d97706;
+  font-family: 'Kaushan Script', 'Caveat', cursive;
+  font-style: normal;
+}
+
+.corp-group-heading p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--wv-muted);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.corp-group-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  grid-template-rows: repeat(2, 265px);
+  gap: 18px;
+}
+
+.corp-group-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--wv-forest);
+  box-shadow: 0 18px 38px rgba(24, 74, 39, 0.16);
+}
+
+.corp-group-card-main {
+  grid-row: 1 / span 2;
+}
+
+.corp-group-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.7s var(--wv-spring);
+}
+
+.corp-group-card:hover img {
+  transform: scale(1.06);
+}
+
+.corp-group-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 22px;
+  background: linear-gradient(180deg, transparent 0%, rgba(9, 38, 18, 0.92) 100%);
+  color: #fff;
+}
+
+.corp-group-overlay span {
+  width: fit-content;
+  margin-bottom: 7px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #ffd15c;
+  color: var(--wv-forest-deep);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.corp-group-overlay h3 {
+  margin: 0;
+  color: #fff;
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  line-height: 1.12;
+}
+
+@media (min-width: 761px) and (max-width: 1000px) {
+  body.corporate-page .nav-container {
+    width: calc(100% - 24px);
+    gap: 10px;
+  }
+
+  body.corporate-page .nav-links {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  body.corporate-page .nav-links a {
+    padding: 6px 4px;
+    font-size: clamp(0.68rem, 0.9vw, 0.78rem);
+  }
+
+  body.corporate-page .btn-book-nav {
+    padding: 9px 10px;
+    font-size: 0.76rem;
+  }
+
+  body.corporate-page .nav-toggle {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  body.corporate-page .nav-container {
+    width: calc(100% - 24px);
+  }
+
+  body.corporate-page .nav-toggle {
+    display: flex;
+    order: 2;
+  }
+
+  body.corporate-page .nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% - 2px);
+    left: 12px;
+    right: 12px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 14px;
+    border: 1px solid rgba(24, 74, 39, 0.12);
+    border-radius: 20px;
+    background: rgba(251, 247, 236, 0.98);
+    box-shadow: 0 18px 40px rgba(24, 74, 39, 0.16);
+  }
+
+  body.corporate-page .nav-links.open {
+    display: flex;
+  }
+
+  body.corporate-page .nav-links.open a {
+    color: var(--wv-forest-deep);
+    text-shadow: none;
+  }
+
+  body.corporate-page .nav-links a {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 0.9rem;
+  }
+
+  body.corporate-page .btn-book-nav {
+    order: 3;
+  }
+}
+
+@media (max-width: 640px) {
+  body.corporate-page .nav-container {
+    min-height: 62px;
+  }
+
+  body.corporate-page .brand-logo img {
+    height: 38px;
+  }
+
+  body.corporate-page .brand-wordmark {
+    display: inline;
+    font-size: 1.25rem;
+  }
+
+  body.corporate-page .btn-book-nav {
+    padding: 9px 11px;
+    font-size: 0.78rem;
+  }
   border-bottom: 1px solid rgba(24, 74, 39, 0.1);
 }
 
@@ -31,7 +293,8 @@ body.corporate-page .site-header {
   width: 100%;
   height: 108%;
   object-fit: cover;
-  object-position: center 28%;
+  object-position: center 56%;
+  filter: brightness(1.18) saturate(1.08) contrast(1.03);
   transform: scale(1.04);
   transition: transform 0.25s ease-out;
 }
@@ -40,9 +303,9 @@ body.corporate-page .site-header {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 78% 28%, rgba(255, 209, 92, 0.24), transparent 42%),
-    linear-gradient(100deg, rgba(11, 36, 18, 0.94) 0%, rgba(18, 55, 28, 0.8) 48%, rgba(16, 48, 24, 0.34) 100%),
-    linear-gradient(180deg, rgba(16, 48, 24, 0.18) 0%, rgba(11, 36, 18, 0.48) 100%);
+    radial-gradient(circle at 76% 38%, rgba(255, 209, 92, 0.12), transparent 48%),
+    linear-gradient(100deg, rgba(11, 36, 18, 0.82) 0%, rgba(18, 55, 28, 0.55) 48%, rgba(16, 48, 24, 0.12) 100%),
+    linear-gradient(180deg, rgba(16, 48, 24, 0.08) 0%, rgba(11, 36, 18, 0.34) 100%);
 }
 
 .corp-hero-inner {
@@ -785,6 +1048,19 @@ body.corporate-page .site-header {
   .corp-act-grid,
   .form-row-2 {
     grid-template-columns: 1fr;
+  }
+
+  .corp-group-showcase {
+    padding: 52px 0 44px;
+  }
+
+  .corp-group-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 360px repeat(2, 230px);
+  }
+
+  .corp-group-card-main {
+    grid-row: auto;
   }
 
   .enquiry-info-panel,

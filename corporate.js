@@ -95,14 +95,18 @@
 
   // 5. Big Corporate Gallery Scroll Reveal, Parallax & Lightbox
   const corpGalleryPhotos = [
-    { src: 'https://www.wildvadi.com/assets/images/corporate-outings.webp', caption: 'Team Spirit — Corporate Offsite Crew' },
-    { src: 'assets/hero-zipline.jpg', caption: 'Sky Thrills — Flying Fox Challenge' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/paingtball.webp', caption: 'Strategy — Paintball Arena' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/5.jpeg', caption: 'Bonding — Group Challenges' },
-    { src: 'assets/cta-sunset-forest.jpg', caption: 'Atmosphere — 15+ Acres of Green' },
-    { src: 'https://www.wildvadi.com/assets/images/opt/tripp.webp', caption: 'Speed — ATV Off-Road Relay' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/6.jpeg', caption: 'Celebration — Rain Dance & DJ' },
-    { src: 'https://www.wildvadi.com/assets/images/gallery/3.jpeg', caption: 'Squad — Unforgettable Outings' }
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0031.jpg', caption: 'Team Spirit — Corporate Offsite Crew' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260922-WA0078.jpg', caption: 'Sky Thrills — Flying Fox Challenge' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0030.jpg', caption: 'Strategy — Paintball Arena' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260423-WA0088.jpg', caption: 'The Park — A Welcoming Entrance' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261121-WA0028.jpg', caption: 'Atmosphere — 15+ Acres of Green' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261023-WA0056.jpg', caption: 'Family Fun — Mini Safari Ride' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260705-WA0026.jpg', caption: 'Celebration — Rain Dance & DJ' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0025.jpg', caption: 'Indoor Play — A Break Between Adventures' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20260423-WA0088.jpg', caption: 'Welcome — Park Entrance' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261003-WA0014.jpg', caption: 'Adventure — Explore Together' },
+    { src: 'assets/Photo%20Clips%20-20261211T060533Z-1-001/IMG-20261010-WA0027.jpg', caption: 'Team Time — Shared Memories' },
+    { src: 'assets/banner.jfif', caption: 'WildVadi — Step Out. Live Wild.' }
   ];
 
   const bentoItems = Array.from(document.querySelectorAll('#corpGalGrid .bento-item'));
